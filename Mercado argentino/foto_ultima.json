@@ -1,16 +1,16 @@
 {
-  "fecha": "2026-11-27 21:36",
-  "mep_al30": 1656.92,
+  "fecha": "2026-11-30 23:42",
+  "mep_al30": 1656.65,
   "soberanos_usd": [
     {
       "ticker": "AL29D",
-      "precio": 50.75,
+      "precio": 50.76,
       "moneda": "USD",
-      "tir_pct": 15.21,
-      "duracion_mod": 1.17,
+      "tir_pct": 15.3,
+      "duracion_mod": 1.16,
       "paridad": 0.8,
       "vencimiento": "09/07/2029",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -18,8 +18,8 @@
         "capital": 10,
         "total": 10.3
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 0.231521739130435,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 0.236413043478261,
       "cupon_actual_pct": 1.0,
       "total_a_cobrar": 61.05,
       "cobro_intereses": 1.05,
@@ -64,22 +64,22 @@
           "total": 10.05
         }
       ],
-      "dias_al_vencimiento": 954,
-      "rendimiento_periodo_neto_pct": 18.49,
-      "tir_neta_aprox_pct": 6.71,
+      "dias_al_vencimiento": 951,
+      "rendimiento_periodo_neto_pct": 18.46,
+      "tir_neta_aprox_pct": 6.72,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.2,
       "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "AL30D",
-      "precio": 49.61,
+      "precio": 49.25,
       "moneda": "USD",
-      "tir_pct": 17.63,
-      "duracion_mod": 1.51,
+      "tir_pct": 18.25,
+      "duracion_mod": 1.49,
       "paridad": 0.8,
       "vencimiento": "09/07/2030",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -87,8 +87,8 @@
         "capital": 8,
         "total": 8.24
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 0.185217391304348,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 0.189130434782609,
       "cupon_actual_pct": 0.75,
       "total_a_cobrar": 65.92,
       "cobro_intereses": 1.92,
@@ -145,22 +145,22 @@
           "total": 8.07
         }
       ],
-      "dias_al_vencimiento": 1319,
-      "rendimiento_periodo_neto_pct": 30.88,
-      "tir_neta_aprox_pct": 7.73,
+      "dias_al_vencimiento": 1316,
+      "rendimiento_periodo_neto_pct": 31.84,
+      "tir_neta_aprox_pct": 7.97,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.5,
-      "riesgo_etiqueta": "medio"
+      "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "AL35D",
-      "precio": 64.04,
+      "precio": 63,
       "moneda": "USD",
-      "tir_pct": 14.57,
-      "duracion_mod": 4.69,
+      "tir_pct": 14.97,
+      "duracion_mod": 4.65,
       "paridad": 0.6,
       "vencimiento": "09/07/2035",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -168,8 +168,8 @@
         "capital": 0,
         "total": 2.063
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 1.59209782608696,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 1.62573369565217,
       "cupon_actual_pct": 4.126,
       "total_a_cobrar": 132.626,
       "cobro_intereses": 32.626,
@@ -262,22 +262,22 @@
           "total": 11.25
         }
       ],
-      "dias_al_vencimiento": 3145,
-      "rendimiento_periodo_neto_pct": 103.99,
-      "tir_neta_aprox_pct": 8.63,
+      "dias_al_vencimiento": 3142,
+      "rendimiento_periodo_neto_pct": 107.35,
+      "tir_neta_aprox_pct": 8.84,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 6.7,
       "riesgo_etiqueta": "alto"
     },
     {
       "ticker": "AE38D",
-      "precio": 67.1,
+      "precio": 66.4,
       "moneda": "USD",
-      "tir_pct": 15.47,
-      "duracion_mod": 3.71,
+      "tir_pct": 15.81,
+      "duracion_mod": 3.67,
       "paridad": 0.7,
       "vencimiento": "09/01/2038",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -285,8 +285,8 @@
         "capital": 0,
         "total": 2.5
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 1.92934782608696,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 1.97010869565217,
       "cupon_actual_pct": 5.0,
       "total_a_cobrar": 131.24,
       "cobro_intereses": 31.25,
@@ -379,22 +379,22 @@
           "total": 5.681363625
         }
       ],
-      "dias_al_vencimiento": 4060,
-      "rendimiento_periodo_neto_pct": 92.65,
-      "tir_neta_aprox_pct": 6.07,
+      "dias_al_vencimiento": 4057,
+      "rendimiento_periodo_neto_pct": 94.68,
+      "tir_neta_aprox_pct": 6.18,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 5.7,
       "riesgo_etiqueta": "medio"
     },
     {
       "ticker": "AL41D",
-      "precio": 59.67,
+      "precio": 59.64,
       "moneda": "USD",
-      "tir_pct": 14.37,
-      "duracion_mod": 4.83,
+      "tir_pct": 14.41,
+      "duracion_mod": 4.82,
       "paridad": 0.6,
       "vencimiento": "09/07/2041",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -402,8 +402,8 @@
         "capital": 0,
         "total": 1.75
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 1.35054347826087,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 1.37907608695652,
       "cupon_actual_pct": 3.5,
       "total_a_cobrar": 136.32146430009,
       "cobro_intereses": 36.33346430009,
@@ -496,22 +496,22 @@
           "total": 5.05121429268
         }
       ],
-      "dias_al_vencimiento": 5337,
-      "rendimiento_periodo_neto_pct": 125.03,
-      "tir_neta_aprox_pct": 5.7,
+      "dias_al_vencimiento": 5334,
+      "rendimiento_periodo_neto_pct": 125.14,
+      "tir_neta_aprox_pct": 5.71,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 6.8,
       "riesgo_etiqueta": "alto"
     },
     {
       "ticker": "GD29D",
-      "precio": 51.65,
+      "precio": 53.2,
       "moneda": "USD",
-      "tir_pct": 13.61,
-      "duracion_mod": 1.18,
+      "tir_pct": 11.08,
+      "duracion_mod": 1.21,
       "paridad": 0.9,
       "vencimiento": "09/07/2029",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -519,8 +519,8 @@
         "capital": 10,
         "total": 10.3
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 0.231521739130435,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 0.236413043478261,
       "cupon_actual_pct": 1.0,
       "total_a_cobrar": 61.05,
       "cobro_intereses": 1.05,
@@ -565,22 +565,22 @@
           "total": 10.05
         }
       ],
-      "dias_al_vencimiento": 954,
-      "rendimiento_periodo_neto_pct": 16.42,
-      "tir_neta_aprox_pct": 5.99,
+      "dias_al_vencimiento": 951,
+      "rendimiento_periodo_neto_pct": 13.03,
+      "tir_neta_aprox_pct": 4.81,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.2,
       "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "GD30D",
-      "precio": 51.37,
+      "precio": 50.25,
       "moneda": "USD",
-      "tir_pct": 15.19,
-      "duracion_mod": 1.55,
+      "tir_pct": 16.82,
+      "duracion_mod": 1.52,
       "paridad": 0.8,
       "vencimiento": "09/07/2030",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -588,8 +588,8 @@
         "capital": 8,
         "total": 8.24
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 0.185217391304348,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 0.189130434782609,
       "cupon_actual_pct": 0.75,
       "total_a_cobrar": 65.92,
       "cobro_intereses": 1.92,
@@ -646,22 +646,22 @@
           "total": 8.07
         }
       ],
-      "dias_al_vencimiento": 1319,
-      "rendimiento_periodo_neto_pct": 26.4,
-      "tir_neta_aprox_pct": 6.7,
+      "dias_al_vencimiento": 1316,
+      "rendimiento_periodo_neto_pct": 29.21,
+      "tir_neta_aprox_pct": 7.37,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.5,
       "riesgo_etiqueta": "medio"
     },
     {
       "ticker": "GD35D",
-      "precio": 68,
+      "precio": 66.98,
       "moneda": "USD",
-      "tir_pct": 13.22,
-      "duracion_mod": 4.77,
+      "tir_pct": 13.58,
+      "duracion_mod": 4.74,
       "paridad": 0.7,
       "vencimiento": "09/07/2035",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -669,8 +669,8 @@
         "capital": 0,
         "total": 2.063
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 1.59209782608696,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 1.62573369565217,
       "cupon_actual_pct": 4.126,
       "total_a_cobrar": 132.626,
       "cobro_intereses": 32.626,
@@ -763,22 +763,22 @@
           "total": 11.25
         }
       ],
-      "dias_al_vencimiento": 3145,
-      "rendimiento_periodo_neto_pct": 92.11,
-      "tir_neta_aprox_pct": 7.87,
+      "dias_al_vencimiento": 3142,
+      "rendimiento_periodo_neto_pct": 95.03,
+      "tir_neta_aprox_pct": 8.07,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
-      "riesgo_puntos": 6.8,
+      "riesgo_puntos": 6.7,
       "riesgo_etiqueta": "alto"
     },
     {
       "ticker": "GD38D",
-      "precio": 73.26,
+      "precio": 72.06,
       "moneda": "USD",
-      "tir_pct": 13.02,
-      "duracion_mod": 3.93,
+      "tir_pct": 13.5,
+      "duracion_mod": 3.88,
       "paridad": 0.7,
       "vencimiento": "09/01/2038",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -786,8 +786,8 @@
         "capital": 0,
         "total": 2.5
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 1.92934782608696,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 1.97010869565217,
       "cupon_actual_pct": 5.0,
       "total_a_cobrar": 131.24,
       "cobro_intereses": 31.25,
@@ -880,22 +880,22 @@
           "total": 5.681363625
         }
       ],
-      "dias_al_vencimiento": 4060,
-      "rendimiento_periodo_neto_pct": 76.45,
-      "tir_neta_aprox_pct": 5.24,
+      "dias_al_vencimiento": 4057,
+      "rendimiento_periodo_neto_pct": 79.39,
+      "tir_neta_aprox_pct": 5.4,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 5.9,
       "riesgo_etiqueta": "medio"
     },
     {
       "ticker": "GD41D",
-      "precio": 64.01,
+      "precio": 62.81,
       "moneda": "USD",
-      "tir_pct": 12.86,
-      "duracion_mod": 5.03,
+      "tir_pct": 13.28,
+      "duracion_mod": 4.96,
       "paridad": 0.6,
       "vencimiento": "09/07/2041",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -903,8 +903,8 @@
         "capital": 0,
         "total": 1.75
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 1.35054347826087,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 1.37907608695652,
       "cupon_actual_pct": 3.5,
       "total_a_cobrar": 136.32146430009,
       "cobro_intereses": 36.33346430009,
@@ -997,22 +997,22 @@
           "total": 5.05121429268
         }
       ],
-      "dias_al_vencimiento": 5337,
-      "rendimiento_periodo_neto_pct": 109.77,
-      "tir_neta_aprox_pct": 5.2,
+      "dias_al_vencimiento": 5334,
+      "rendimiento_periodo_neto_pct": 113.78,
+      "tir_neta_aprox_pct": 5.34,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 7.0,
       "riesgo_etiqueta": "alto"
     },
     {
       "ticker": "GD46D",
-      "precio": 56.6,
+      "precio": 59.75,
       "moneda": "USD",
-      "tir_pct": 13.3,
-      "duracion_mod": 5.1,
+      "tir_pct": 12.22,
+      "duracion_mod": 5.32,
       "paridad": 0.6,
       "vencimiento": "09/07/2046",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-09",
@@ -1020,8 +1020,8 @@
         "capital": 2.273,
         "total": 4.14845454733
       },
-      "dias_al_proximo_pago": 42,
-      "intereses_corridos": 1.44736166152641,
+      "dias_al_proximo_pago": 39,
+      "intereses_corridos": 1.4779397247981,
       "cupon_actual_pct": 4.126,
       "total_a_cobrar": 136.19447728125,
       "cobro_intereses": 45.27447728125,
@@ -1114,11 +1114,11 @@
           "total": 3.8070909
         }
       ],
-      "dias_al_vencimiento": 7163,
-      "rendimiento_periodo_neto_pct": 137.01,
-      "tir_neta_aprox_pct": 4.5,
+      "dias_al_vencimiento": 7160,
+      "rendimiento_periodo_neto_pct": 124.52,
+      "tir_neta_aprox_pct": 4.21,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
-      "riesgo_puntos": 7.1,
+      "riesgo_puntos": 7.3,
       "riesgo_etiqueta": "alto"
     }
   ],
@@ -1131,291 +1131,291 @@
     },
     {
       "ticker": "TX28",
-      "precio": 1430,
+      "precio": 1432,
       "moneda": "pesos CER",
-      "tir_pct": 9.22,
-      "duracion_mod": 1.11,
+      "tir_pct": 9.34,
+      "duracion_mod": 1.1,
       "paridad": 0.9,
       "vencimiento": "09/11/2028",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-05-09",
-        "interes": 17.3587875667362,
-        "capital": 385.750834816359,
-        "total": 403.109622383095
+        "interes": 17.3924909061835,
+        "capital": 386.499797915188,
+        "total": 403.892288821372
       },
-      "dias_al_proximo_pago": 162,
-      "intereses_corridos": 1.82219316998888,
+      "dias_al_proximo_pago": 159,
+      "intereses_corridos": 2.11400441953611,
       "cupon_actual_pct": 2.25,
-      "total_a_cobrar": 1586.40030818228,
-      "cobro_intereses": 43.3969689168404,
-      "cobro_capital": 1543.00333926544,
+      "total_a_cobrar": 1589.48041892621,
+      "cobro_intereses": 43.4812272654587,
+      "cobro_capital": 1545.99919166075,
       "detalle_amortizacion": "Su amortización será en 10 pagos semestrales desde 5/24.",
       "detalle_intereses": "Su cupón de interés será del 2.25% sobre el índice CER",
       "cronograma": [
         {
           "fecha": "2027-05-09",
-          "interes": 17.3587875667362,
-          "capital": 385.750834816359,
-          "total": 403.109622383095
+          "interes": 17.3924909061835,
+          "capital": 386.499797915188,
+          "total": 403.892288821372
         },
         {
           "fecha": "2027-11-09",
-          "interes": 13.0190906750521,
-          "capital": 385.750834816359,
-          "total": 398.769925491411
+          "interes": 13.0443681796376,
+          "capital": 386.499797915188,
+          "total": 399.544166094826
         },
         {
           "fecha": "2028-05-09",
-          "interes": 8.67939378336808,
-          "capital": 385.750834816359,
-          "total": 394.430228599727
+          "interes": 8.69624545309173,
+          "capital": 386.499797915188,
+          "total": 395.19604336828
         },
         {
           "fecha": "2028-11-09",
-          "interes": 4.33969689168404,
-          "capital": 385.750834816359,
-          "total": 390.090531708043
+          "interes": 4.34812272654587,
+          "capital": 386.499797915188,
+          "total": 390.847920641734
         }
       ],
-      "dias_al_vencimiento": 712,
-      "rendimiento_periodo_neto_pct": 9.27,
-      "tir_neta_aprox_pct": 4.65,
+      "dias_al_vencimiento": 709,
+      "rendimiento_periodo_neto_pct": 9.33,
+      "tir_neta_aprox_pct": 4.7,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.1,
       "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "TZXD6",
-      "precio": 320.35,
+      "precio": 321.1,
       "moneda": "pesos CER",
-      "tir_pct": 3.31,
-      "duracion_mod": 0.05,
+      "tir_pct": 2.97,
+      "duracion_mod": 0.04,
       "paridad": 1.0,
       "vencimiento": "15/12/2026",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "OJO: los costos se comen el rendimiento — neto del período <= 0",
       "proximo_pago": {
         "fecha": "2026-12-15",
         "interes": 0,
-        "capital": 320.842789978587,
-        "total": 320.842789978587
+        "capital": 321.465729421696,
+        "total": 321.465729421696
       },
-      "dias_al_proximo_pago": 17,
+      "dias_al_proximo_pago": 14,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 320.842789978587,
+      "total_a_cobrar": 321.465729421696,
       "cobro_intereses": 0,
-      "cobro_capital": 320.842789978587,
+      "cobro_capital": 321.465729421696,
       "detalle_amortizacion": "Íntegra al vencimiento.",
       "detalle_intereses": "Cero cupón",
       "cronograma": [
         {
           "fecha": "2026-12-15",
           "interes": 0,
-          "capital": 320.842789978587,
-          "total": 320.842789978587
+          "capital": 321.465729421696,
+          "total": 321.465729421696
         }
       ],
-      "dias_al_vencimiento": 17,
-      "rendimiento_periodo_neto_pct": -1.35,
-      "tir_neta_aprox_pct": -25.32,
+      "dias_al_vencimiento": 14,
+      "rendimiento_periodo_neto_pct": -1.39,
+      "tir_neta_aprox_pct": -30.58,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 2.0,
       "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "TZXD7",
-      "precio": 292.9,
+      "precio": 293.6,
       "moneda": "pesos CER",
-      "tir_pct": 9.09,
-      "duracion_mod": 0.96,
+      "tir_pct": 9.12,
+      "duracion_mod": 0.95,
       "paridad": 0.9,
       "vencimiento": "15/12/2027",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-12-15",
         "interes": 0,
-        "capital": 320.842789978587,
-        "total": 320.842789978587
+        "capital": 321.465729421696,
+        "total": 321.465729421696
       },
-      "dias_al_proximo_pago": 382,
+      "dias_al_proximo_pago": 379,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 320.842789978587,
+      "total_a_cobrar": 321.465729421696,
       "cobro_intereses": 0,
-      "cobro_capital": 320.842789978587,
+      "cobro_capital": 321.465729421696,
       "detalle_amortizacion": "Integra al vencimiento",
       "detalle_intereses": "Cero cupón",
       "cronograma": [
         {
           "fecha": "2027-12-15",
           "interes": 0,
-          "capital": 320.842789978587,
-          "total": 320.842789978587
+          "capital": 321.465729421696,
+          "total": 321.465729421696
         }
       ],
-      "dias_al_vencimiento": 382,
-      "rendimiento_periodo_neto_pct": 7.89,
-      "tir_neta_aprox_pct": 7.53,
+      "dias_al_vencimiento": 379,
+      "rendimiento_periodo_neto_pct": 7.85,
+      "tir_neta_aprox_pct": 7.55,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.0,
       "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "TZX27",
-      "precio": 424,
+      "precio": 425.15,
       "moneda": "pesos CER",
-      "tir_pct": 4.03,
-      "duracion_mod": 0.57,
+      "tir_pct": 3.95,
+      "duracion_mod": 0.56,
       "paridad": 1.0,
       "vencimiento": "30/06/2027",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-06-30",
         "interes": 0,
-        "capital": 433.97642673713,
-        "total": 433.97642673713
+        "capital": 434.819023304789,
+        "total": 434.819023304789
       },
-      "dias_al_proximo_pago": 214,
+      "dias_al_proximo_pago": 211,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 433.97642673713,
+      "total_a_cobrar": 434.819023304789,
       "cobro_intereses": 0,
-      "cobro_capital": 433.97642673713,
+      "cobro_capital": 434.819023304789,
       "detalle_amortizacion": "Íntegra al vencimiento.",
       "detalle_intereses": "Cero cupón.",
       "cronograma": [
         {
           "fecha": "2027-06-30",
           "interes": 0,
-          "capital": 433.97642673713,
-          "total": 433.97642673713
+          "capital": 434.819023304789,
+          "total": 434.819023304789
         }
       ],
-      "dias_al_vencimiento": 214,
-      "rendimiento_periodo_neto_pct": 0.82,
-      "tir_neta_aprox_pct": 1.39,
+      "dias_al_vencimiento": 211,
+      "rendimiento_periodo_neto_pct": 0.74,
+      "tir_neta_aprox_pct": 1.28,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 2.6,
       "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "TZX28",
-      "precio": 368,
+      "precio": 367.3,
       "moneda": "pesos CER",
-      "tir_pct": 10.94,
-      "duracion_mod": 1.43,
+      "tir_pct": 11.27,
+      "duracion_mod": 1.42,
       "paridad": 0.8,
       "vencimiento": "30/06/2028",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2028-06-30",
         "interes": 0,
-        "capital": 433.97642673713,
-        "total": 433.97642673713
+        "capital": 434.819023304789,
+        "total": 434.819023304789
       },
-      "dias_al_proximo_pago": 580,
+      "dias_al_proximo_pago": 577,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 433.97642673713,
+      "total_a_cobrar": 434.819023304789,
       "cobro_intereses": 0,
-      "cobro_capital": 433.97642673713,
+      "cobro_capital": 434.819023304789,
       "detalle_amortizacion": "Íntegra al vencimiento.",
       "detalle_intereses": "Cero cupón.",
       "cronograma": [
         {
           "fecha": "2028-06-30",
           "interes": 0,
-          "capital": 433.97642673713,
-          "total": 433.97642673713
+          "capital": 434.819023304789,
+          "total": 434.819023304789
         }
       ],
-      "dias_al_vencimiento": 580,
-      "rendimiento_periodo_neto_pct": 16.16,
-      "tir_neta_aprox_pct": 9.88,
+      "dias_al_vencimiento": 577,
+      "rendimiento_periodo_neto_pct": 16.6,
+      "tir_neta_aprox_pct": 10.21,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.4,
       "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "TZXS7",
-      "precio": 114.9,
+      "precio": 115.25,
       "moneda": "pesos CER",
-      "tir_pct": 5.6,
+      "tir_pct": 5.51,
       "duracion_mod": 0.79,
       "paridad": 1.0,
       "vencimiento": "30/09/2027",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-09-30",
         "interes": 0,
-        "capital": 120.271717701159,
-        "total": 120.271717701159
+        "capital": 120.505233925262,
+        "total": 120.505233925262
       },
-      "dias_al_proximo_pago": 306,
+      "dias_al_proximo_pago": 303,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 120.271717701159,
+      "total_a_cobrar": 120.505233925262,
       "cobro_intereses": 0,
-      "cobro_capital": 120.271717701159,
+      "cobro_capital": 120.505233925262,
       "detalle_amortizacion": "Ajuste de capital: El capital será ajustado por el Coeficiente de Estabilización de Referencia (CER) informado por el BCRA, correspondiente al período transcurrido entre los 10 días hábiles anteriores a la fecha de emisión y los 10 días hábiles anteriores a la fecha de vencimiento del servicio de amortización de capital correspondiente.Amortización: Íntegra al vencimiento.",
       "detalle_intereses": "Cero cupón.",
       "cronograma": [
         {
           "fecha": "2027-09-30",
           "interes": 0,
-          "capital": 120.271717701159,
-          "total": 120.271717701159
+          "capital": 120.505233925262,
+          "total": 120.505233925262
         }
       ],
-      "dias_al_vencimiento": 306,
-      "rendimiento_periodo_neto_pct": 3.1,
-      "tir_neta_aprox_pct": 3.71,
+      "dias_al_vencimiento": 303,
+      "rendimiento_periodo_neto_pct": 2.99,
+      "tir_neta_aprox_pct": 3.61,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 2.8,
       "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "TZXS8",
-      "precio": 98.75,
+      "precio": 99.4,
       "moneda": "pesos CER",
-      "tir_pct": 11.34,
+      "tir_pct": 11.11,
       "duracion_mod": 1.65,
       "paridad": 0.8,
       "vencimiento": "29/09/2028",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2028-09-29",
         "interes": 0,
-        "capital": 120.271717701159,
-        "total": 120.271717701159
+        "capital": 120.505233925262,
+        "total": 120.505233925262
       },
-      "dias_al_proximo_pago": 671,
+      "dias_al_proximo_pago": 668,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 120.271717701159,
+      "total_a_cobrar": 120.505233925262,
       "cobro_intereses": 0,
-      "cobro_capital": 120.271717701159,
+      "cobro_capital": 120.505233925262,
       "detalle_amortizacion": "El capital será ajustado por el Coeficiente de Estabilización de Referencia (CER) informado por el BCRA, correspondiente al período transcurrido entre los 10 días hábiles anteriores a la fecha de emisión y los 10 días hábiles anteriores a la fecha de vencimiento del servicio de amortización de capital correspondiente.Amortización: Íntegra al vencimiento.",
       "detalle_intereses": "Cero cupón.",
       "cronograma": [
         {
           "fecha": "2028-09-29",
           "interes": 0,
-          "capital": 120.271717701159,
-          "total": 120.271717701159
+          "capital": 120.505233925262,
+          "total": 120.505233925262
         }
       ],
-      "dias_al_vencimiento": 671,
-      "rendimiento_periodo_neto_pct": 19.96,
-      "tir_neta_aprox_pct": 10.41,
+      "dias_al_vencimiento": 668,
+      "rendimiento_periodo_neto_pct": 19.41,
+      "tir_neta_aprox_pct": 10.18,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.6,
       "riesgo_etiqueta": "medio"
@@ -1424,273 +1424,174 @@
   "otros_pesos": [
     {
       "ticker": "TZV27",
-      "precio": 159100,
+      "precio": 159500,
       "moneda": "pesos",
-      "tir_pct": 1.06,
-      "duracion_mod": 0.58,
+      "tir_pct": 1.46,
+      "duracion_mod": 0.57,
       "paridad": 1.0,
       "vencimiento": "30/06/2027",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "OJO: los costos se comen el rendimiento — neto del período <= 0",
       "proximo_pago": {
         "fecha": "2027-06-30",
         "interes": 0,
-        "capital": 160087.524414,
-        "total": 160087.524414
+        "capital": 160846.948242,
+        "total": 160846.948242
       },
-      "dias_al_proximo_pago": 214,
+      "dias_al_proximo_pago": 211,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 160087.524414,
+      "total_a_cobrar": 160846.948242,
       "cobro_intereses": 0,
-      "cobro_capital": 160087.524414,
+      "cobro_capital": 160846.948242,
       "detalle_amortizacion": "Moneda de pago Pesos al tipo de cambio aplicable.Tipo de cambio aplicable: Es el tipo de cambio de referencia publicado por el BCRA en función de laComunicación \"A\" 3500 correspondiente al tercer día hábil previo a la fecha de pago.Amortización: Íntegra al vencimiento al tipo de cambio aplicable.",
       "detalle_intereses": "A descuento.",
       "cronograma": [
         {
           "fecha": "2027-06-30",
           "interes": 0,
-          "capital": 160087.524414,
-          "total": 160087.524414
+          "capital": 160846.948242,
+          "total": 160846.948242
         }
       ],
-      "dias_al_vencimiento": 214,
-      "rendimiento_periodo_neto_pct": -0.89,
-      "tir_neta_aprox_pct": -1.51,
+      "dias_al_vencimiento": 211,
+      "rendimiento_periodo_neto_pct": -0.67,
+      "tir_neta_aprox_pct": -1.16,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 2.6,
       "riesgo_etiqueta": "bajo"
     },
     {
       "ticker": "TZV28",
-      "precio": 128030,
-      "moneda": "pesos",
-      "tir_pct": 15.1,
-      "duracion_mod": 1.38,
-      "paridad": 0.8,
-      "vencimiento": "30/06/2028",
-      "fecha_precio": "2026-11-27T17:00",
-      "estado": "ok",
-      "proximo_pago": {
-        "fecha": "2028-06-30",
-        "interes": 0,
-        "capital": 160087.524414,
-        "total": 160087.524414
-      },
-      "dias_al_proximo_pago": 580,
-      "intereses_corridos": 0,
-      "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 160087.524414,
-      "cobro_intereses": 0,
-      "cobro_capital": 160087.524414,
-      "detalle_amortizacion": "Íntegra al vencimiento.",
-      "detalle_intereses": "Cero cupón.",
-      "cronograma": [
-        {
-          "fecha": "2028-06-30",
-          "interes": 0,
-          "capital": 160087.524414,
-          "total": 160087.524414
-        }
-      ],
-      "dias_al_vencimiento": 580,
-      "rendimiento_periodo_neto_pct": 23.16,
-      "tir_neta_aprox_pct": 14.01,
-      "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
-      "riesgo_puntos": 3.4,
-      "riesgo_etiqueta": "bajo"
+      "estado": "sin precio",
+      "riesgo_puntos": null,
+      "riesgo_etiqueta": "sin datos"
     },
     {
       "ticker": "TZVD8",
-      "precio": 121120,
+      "precio": 122500,
       "moneda": "pesos",
-      "tir_pct": 14.6,
-      "duracion_mod": 1.79,
+      "tir_pct": 14.29,
+      "duracion_mod": 1.78,
       "paridad": 0.8,
       "vencimiento": "15/12/2028",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2028-12-15",
         "interes": 0,
-        "capital": 160087.524414,
-        "total": 160087.524414
+        "capital": 160846.948242,
+        "total": 160846.948242
       },
-      "dias_al_proximo_pago": 748,
+      "dias_al_proximo_pago": 745,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 160087.524414,
+      "total_a_cobrar": 160846.948242,
       "cobro_intereses": 0,
-      "cobro_capital": 160087.524414,
+      "cobro_capital": 160846.948242,
       "detalle_amortizacion": "Integra al vencimiento",
       "detalle_intereses": "Cero cupón.",
       "cronograma": [
         {
           "fecha": "2028-12-15",
           "interes": 0,
-          "capital": 160087.524414,
-          "total": 160087.524414
+          "capital": 160846.948242,
+          "total": 160846.948242
         }
       ],
-      "dias_al_vencimiento": 748,
-      "rendimiento_periodo_neto_pct": 30.19,
-      "tir_neta_aprox_pct": 13.74,
+      "dias_al_vencimiento": 745,
+      "rendimiento_periodo_neto_pct": 29.33,
+      "tir_neta_aprox_pct": 13.43,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.8,
       "riesgo_etiqueta": "medio"
     },
     {
       "ticker": "TXMJ8",
-      "precio": 104,
-      "moneda": "pesos",
-      "tir_pct": 6.36,
-      "duracion_mod": 1.49,
-      "paridad": 0.9,
-      "vencimiento": "30/06/2028",
-      "fecha_precio": "2026-11-27T17:00",
-      "estado": "ok",
-      "proximo_pago": {
-        "fecha": "2028-06-30",
-        "interes": 0,
-        "capital": 114.709937240641,
-        "total": 114.709937240641
-      },
-      "dias_al_proximo_pago": 580,
-      "intereses_corridos": 0,
-      "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 114.709937240641,
-      "cobro_intereses": 0,
-      "cobro_capital": 114.709937240641,
-      "detalle_amortizacion": "Integra al vencimiento",
-      "detalle_intereses": "Al vencimiento el instrumento pagará el máximo de:(i)El saldo de capital de la letra ajustado conforme al Coeficiente de Estabilización de Referencia (CER) informado por el BCRA, correspondiente al período transcurrido entre los 10 días hábiles anteriores a la fecha de emisión y los 10 días hábiles anteriores a la fecha de vencimiento del servicio de amortización de capital correspondiente.(ii)El devengado de los intereses a la tasa efectiva mensual ¿TAMAR TEM¿ capitalizable mensualmente hasta el vencimiento del instrumento más un margen del 3,00%. Los intereses serán calculados sobre la base de meses de treinta (30) días y años de trescientos sesenta (360) días (30/360).",
-      "cronograma": [
-        {
-          "fecha": "2028-06-30",
-          "interes": 0,
-          "capital": 114.709937240641,
-          "total": 114.709937240641
-        }
-      ],
-      "dias_al_vencimiento": 580,
-      "rendimiento_periodo_neto_pct": 8.64,
-      "tir_neta_aprox_pct": 5.35,
-      "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
-      "riesgo_puntos": 3.5,
-      "riesgo_etiqueta": "bajo"
+      "estado": "sin precio",
+      "riesgo_puntos": null,
+      "riesgo_etiqueta": "sin datos"
     },
     {
       "ticker": "TXMJ9",
-      "precio": 95.05,
+      "precio": 95.67,
       "moneda": "pesos",
-      "tir_pct": 8.19,
+      "tir_pct": 8.03,
       "duracion_mod": 2.39,
       "paridad": 0.8,
       "vencimiento": "29/06/2029",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2029-06-29",
         "interes": 0,
-        "capital": 116.513791016088,
-        "total": 116.513791016088
+        "capital": 116.740010954192,
+        "total": 116.740010954192
       },
-      "dias_al_proximo_pago": 944,
+      "dias_al_proximo_pago": 941,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 116.513791016088,
+      "total_a_cobrar": 116.740010954192,
       "cobro_intereses": 0,
-      "cobro_capital": 116.513791016088,
+      "cobro_capital": 116.740010954192,
       "detalle_amortizacion": "Íntegra al vencimiento.",
       "detalle_intereses": "Al vencimiento el instrumento pagará el máximo de: (i) El saldo de capital de la letra ajustado conforme al Coeficiente de Estabilización de Referencia (CER) informado por el BCRA, correspondiente al período transcurrido entre los 10 días hábiles anteriores a la fecha de emisión y los 10 días hábiles anteriores a la fecha de vencimiento del servicio de amortización de capital correspondiente. El devengado de los intereses a la tasa efectiva mensual “TAMAR TEM” capitalizable mensualmente hasta el vencimiento del instrumento más un margen del 3,00%. Los intereses serán calculados sobre la base de meses de treinta (30) días y años de trescientos sesenta (360) días (30/360).",
       "cronograma": [
         {
           "fecha": "2029-06-29",
           "interes": 0,
-          "capital": 116.513791016088,
-          "total": 116.513791016088
+          "capital": 116.740010954192,
+          "total": 116.740010954192
         }
       ],
-      "dias_al_vencimiento": 944,
-      "rendimiento_periodo_neto_pct": 20.74,
-      "tir_neta_aprox_pct": 7.56,
+      "dias_al_vencimiento": 941,
+      "rendimiento_periodo_neto_pct": 20.19,
+      "tir_neta_aprox_pct": 7.39,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 4.4,
       "riesgo_etiqueta": "medio"
     },
     {
       "ticker": "TXMD8",
-      "precio": 96.1,
-      "moneda": "pesos",
-      "tir_pct": 7.53,
-      "duracion_mod": 1.9,
-      "paridad": 0.9,
-      "vencimiento": "15/12/2028",
-      "fecha_precio": "2026-11-27T17:00",
-      "estado": "ok",
-      "proximo_pago": {
-        "fecha": "2028-12-15",
-        "interes": 0,
-        "capital": 111.508122466298,
-        "total": 111.508122466298
-      },
-      "dias_al_proximo_pago": 748,
-      "intereses_corridos": 0,
-      "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 111.508122466298,
-      "cobro_intereses": 0,
-      "cobro_capital": 111.508122466298,
-      "detalle_amortizacion": "Íntegra al vencimiento.",
-      "detalle_intereses": "Al vencimiento el instrumento pagará el máximo de:(i)El saldo de capital del bono ajustado conforme al Coeficiente de Estabilización de Referencia (CER) informado por el BCRA, correspondiente al período transcurrido entre los 10 días hábiles anteriores a la fecha de emisión y los 10 días hábiles anteriores a la fecha de vencimiento del servicio de interés o amortización de capital correspondiente, o(ii)El devengado de los intereses a la tasa efectiva mensual ¿TAMAR TEM¿ capitalizable mensualmente hasta el vencimiento del instrumento más un margen del 3,00%. Los intereses serán calculados sobre la base de meses de treinta (30) días y años de trescientos sesenta (360) días (30/360).",
-      "cronograma": [
-        {
-          "fecha": "2028-12-15",
-          "interes": 0,
-          "capital": 111.508122466298,
-          "total": 111.508122466298
-        }
-      ],
-      "dias_al_vencimiento": 748,
-      "rendimiento_periodo_neto_pct": 14.29,
-      "tir_neta_aprox_pct": 6.73,
-      "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
-      "riesgo_puntos": 3.9,
-      "riesgo_etiqueta": "medio"
+      "estado": "sin precio",
+      "riesgo_puntos": null,
+      "riesgo_etiqueta": "sin datos"
     },
     {
       "ticker": "TXMD9",
-      "precio": 88.96,
+      "precio": 89.36,
       "moneda": "pesos",
-      "tir_pct": 11.67,
+      "tir_pct": 11.58,
       "duracion_mod": 1.83,
       "paridad": 0.8,
       "vencimiento": "14/12/2029",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2028-12-15",
         "interes": 0,
-        "capital": 111.508122466298,
-        "total": 111.508122466298
+        "capital": 111.724623537479,
+        "total": 111.724623537479
       },
-      "dias_al_proximo_pago": 748,
+      "dias_al_proximo_pago": 745,
       "intereses_corridos": 0,
       "cupon_actual_pct": 0.0,
-      "total_a_cobrar": 111.508122466298,
+      "total_a_cobrar": 111.724623537479,
       "cobro_intereses": 0,
-      "cobro_capital": 111.508122466298,
+      "cobro_capital": 111.724623537479,
       "detalle_amortizacion": "Integra al vencimiento.",
       "detalle_intereses": "Al vencimiento el instrumento pagará el máximo de:(i) El saldo de capital del bono ajustado conforme al Coeficiente de Estabilización de Referencia (CER) informado por el BCRA, correspondiente al período transcurrido entre los 10 días hábiles anteriores a la fecha de emisión y los 10 días hábiles anteriores a la fecha de vencimiento del servicio de interés o amortización de capital correspondiente, o(ii) El devengado de los intereses a la tasa efectiva mensual ¿TAMAR TEM¿ capitalizable mensualmente hasta el vencimiento del instrumento más un margen del 3,00%. Los intereses serán calculados sobre la base de meses de treinta (30) días y años de trescientos sesenta (360) días (30/360).",
       "cronograma": [
         {
           "fecha": "2028-12-15",
           "interes": 0,
-          "capital": 111.508122466298,
-          "total": 111.508122466298
+          "capital": 111.724623537479,
+          "total": 111.724623537479
         }
       ],
-      "dias_al_vencimiento": 1112,
-      "rendimiento_periodo_neto_pct": 23.46,
-      "tir_neta_aprox_pct": 7.16,
+      "dias_al_vencimiento": 1109,
+      "rendimiento_periodo_neto_pct": 23.15,
+      "tir_neta_aprox_pct": 7.09,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "riesgo_puntos": 3.8,
       "riesgo_etiqueta": "medio"
@@ -1699,71 +1600,71 @@
   "futuros_dlr": [
     {
       "contrato": "DLR/ABR27",
-      "precio": 1769.0,
+      "precio": 1777.0,
       "vencimiento_aprox": "2027-04-30",
-      "dias": 154,
-      "deval_anual_implicita_pct": 16.8,
-      "fecha_dato": "2026-11-27"
+      "dias": 151,
+      "deval_anual_implicita_pct": 18.5,
+      "fecha_dato": "2026-11-30"
     },
     {
       "contrato": "DLR/DIC26",
-      "precio": 1636.5,
+      "precio": 1643.0,
       "vencimiento_aprox": "2026-12-31",
-      "dias": 34,
-      "deval_anual_implicita_pct": -12.5,
-      "fecha_dato": "2026-11-27"
+      "dias": 31,
+      "deval_anual_implicita_pct": -9.3,
+      "fecha_dato": "2026-11-30"
     },
     {
       "contrato": "DLR/ENE27",
-      "precio": 1667.5,
+      "precio": 1674.5,
       "vencimiento_aprox": "2027-01-31",
-      "dias": 65,
-      "deval_anual_implicita_pct": 3.6,
-      "fecha_dato": "2026-11-27"
+      "dias": 62,
+      "deval_anual_implicita_pct": 6.5,
+      "fecha_dato": "2026-11-30"
     },
     {
       "contrato": "DLR/FEB27",
-      "precio": 1698.5,
+      "precio": 1706.5,
       "vencimiento_aprox": "2027-02-28",
-      "dias": 93,
-      "deval_anual_implicita_pct": 10.2,
-      "fecha_dato": "2026-11-27"
+      "dias": 90,
+      "deval_anual_implicita_pct": 12.8,
+      "fecha_dato": "2026-11-30"
     },
     {
       "contrato": "DLR/JUN27",
-      "precio": 1837.0,
+      "precio": 1845.0,
       "vencimiento_aprox": "2027-06-30",
-      "dias": 215,
-      "deval_anual_implicita_pct": 19.1,
-      "fecha_dato": "2026-11-27"
+      "dias": 212,
+      "deval_anual_implicita_pct": 20.4,
+      "fecha_dato": "2026-11-30"
     },
     {
       "contrato": "DLR/MAR27",
-      "precio": 1732.5,
+      "precio": 1742.5,
       "vencimiento_aprox": "2027-03-31",
-      "dias": 124,
-      "deval_anual_implicita_pct": 14.0,
-      "fecha_dato": "2026-11-27"
+      "dias": 121,
+      "deval_anual_implicita_pct": 16.5,
+      "fecha_dato": "2026-11-30"
     },
     {
       "contrato": "DLR/MAY27",
-      "precio": 1804.0,
+      "precio": 1810.0,
       "vencimiento_aprox": "2027-05-31",
-      "dias": 185,
-      "deval_anual_implicita_pct": 18.3,
-      "fecha_dato": "2026-11-27"
+      "dias": 182,
+      "deval_anual_implicita_pct": 19.4,
+      "fecha_dato": "2026-11-30"
     }
   ],
   "ons_usd": [
     {
       "ticker": "PLC7D",
-      "precio": 98,
+      "precio": 98.6,
       "moneda": "USD",
-      "tir_pct": 8.48,
+      "tir_pct": 8.4,
       "duracion_mod": 6.54,
       "paridad": 1.0,
       "vencimiento": "30/09/2037",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-03-30",
@@ -1771,8 +1672,8 @@
         "capital": 0,
         "total": 5.663
       },
-      "dias_al_proximo_pago": 122,
-      "intereses_corridos": 3.13228205128205,
+      "dias_al_proximo_pago": 119,
+      "intereses_corridos": 3.19451282051282,
       "cupon_actual_pct": 11.326,
       "total_a_cobrar": 177.4635,
       "cobro_intereses": 77.4635,
@@ -1865,9 +1766,9 @@
           "total": 3.775
         }
       ],
-      "dias_al_vencimiento": 3959,
-      "rendimiento_periodo_neto_pct": 78.36,
-      "tir_neta_aprox_pct": 5.48,
+      "dias_al_vencimiento": 3956,
+      "rendimiento_periodo_neto_pct": 77.28,
+      "tir_neta_aprox_pct": 5.42,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ONs Tasa Fija Pluspetrol S.A Clase 7",
       "riesgo_puntos": 7.5,
@@ -1875,13 +1776,13 @@
     },
     {
       "ticker": "CP38D",
-      "precio": 100.75,
+      "precio": 102.45,
       "moneda": "USD",
-      "tir_pct": 11.97,
-      "duracion_mod": 3.11,
-      "paridad": -1.0,
+      "tir_pct": 11.44,
+      "duracion_mod": 3.12,
+      "paridad": 1.0,
       "vencimiento": "28/11/2030",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-05-28",
@@ -1889,9 +1790,9 @@
         "capital": 0,
         "total": 5.938
       },
-      "dias_al_proximo_pago": 181,
-      "intereses_corridos": 0,
-      "cupon_actual_pct": 0.0,
+      "dias_al_proximo_pago": 178,
+      "intereses_corridos": 0.0984198895027624,
+      "cupon_actual_pct": 11.876,
       "total_a_cobrar": 147.504,
       "cobro_intereses": 47.504,
       "cobro_capital": 100,
@@ -1947,9 +1848,9 @@
           "total": 105.938
         }
       ],
-      "dias_al_vencimiento": 1461,
-      "rendimiento_periodo_neto_pct": 44.21,
-      "tir_neta_aprox_pct": 9.58,
+      "dias_al_vencimiento": 1458,
+      "rendimiento_periodo_neto_pct": 41.81,
+      "tir_neta_aprox_pct": 9.14,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON COMPANIA GENERAL DE 11,875 % VTO. 28/11/30",
       "riesgo_puntos": 4.1,
@@ -1957,13 +1858,13 @@
     },
     {
       "ticker": "YM34D",
-      "precio": 105.5,
+      "precio": 104.65,
       "moneda": "USD",
-      "tir_pct": 7.88,
-      "duracion_mod": 4.68,
+      "tir_pct": 8.08,
+      "duracion_mod": 4.66,
       "paridad": 1.0,
       "vencimiento": "17/01/2034",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-17",
@@ -1971,8 +1872,8 @@
         "capital": 0,
         "total": 4.125
       },
-      "dias_al_proximo_pago": 50,
-      "intereses_corridos": 3.00407608695652,
+      "dias_al_proximo_pago": 47,
+      "intereses_corridos": 3.07133152173913,
       "cupon_actual_pct": 8.25,
       "total_a_cobrar": 154.45,
       "cobro_intereses": 54.45,
@@ -2065,9 +1966,9 @@
           "total": 1.65
         }
       ],
-      "dias_al_vencimiento": 2607,
-      "rendimiento_periodo_neto_pct": 44.2,
-      "tir_neta_aprox_pct": 5.26,
+      "dias_al_vencimiento": 2604,
+      "rendimiento_periodo_neto_pct": 45.37,
+      "tir_neta_aprox_pct": 5.38,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON YPF CL. XXXIV REGS 8.25% V 17/01/34",
       "riesgo_puntos": 5.7,
@@ -2077,11 +1978,11 @@
       "ticker": "VSCXD",
       "precio": 96.8,
       "moneda": "USD",
-      "tir_pct": 8.69,
-      "duracion_mod": 6.81,
+      "tir_pct": 8.7,
+      "duracion_mod": 6.8,
       "paridad": 1.0,
       "vencimiento": "08/04/2038",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-04-08",
@@ -2089,8 +1990,8 @@
         "capital": 0,
         "total": 3.938
       },
-      "dias_al_proximo_pago": 131,
-      "intereses_corridos": 1.10350549450549,
+      "dias_al_proximo_pago": 128,
+      "intereses_corridos": 1.16841758241758,
       "cupon_actual_pct": 7.876,
       "total_a_cobrar": 182.77676,
       "cobro_intereses": 82.77676,
@@ -2183,7 +2084,7 @@
           "total": 3.938
         }
       ],
-      "dias_al_vencimiento": 4149,
+      "dias_al_vencimiento": 4146,
       "rendimiento_periodo_neto_pct": 85.98,
       "tir_neta_aprox_pct": 5.61,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
@@ -2193,13 +2094,13 @@
     },
     {
       "ticker": "YMCXD",
-      "precio": 108.4,
+      "precio": 109.4,
       "moneda": "USD",
-      "tir_pct": 7.03,
+      "tir_pct": 6.77,
       "duracion_mod": 3.42,
       "paridad": 1.1,
       "vencimiento": "11/09/2031",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-03-11",
@@ -2207,8 +2108,8 @@
         "capital": 0,
         "total": 4.375
       },
-      "dias_al_proximo_pago": 103,
-      "intereses_corridos": 1.8853591160221,
+      "dias_al_proximo_pago": 100,
+      "intereses_corridos": 1.9578729281768,
       "cupon_actual_pct": 8.75,
       "total_a_cobrar": 138.5,
       "cobro_intereses": 38.5,
@@ -2277,9 +2178,9 @@
           "total": 62.625
         }
       ],
-      "dias_al_vencimiento": 1748,
-      "rendimiento_periodo_neto_pct": 25.85,
-      "tir_neta_aprox_pct": 4.92,
+      "dias_al_vencimiento": 1745,
+      "rendimiento_periodo_neto_pct": 24.7,
+      "tir_neta_aprox_pct": 4.73,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "YPF SOCIEDAD ON  8.75% VTO. 11/09/31",
       "riesgo_puntos": 4.4,
@@ -2287,13 +2188,13 @@
     },
     {
       "ticker": "IRCPD",
-      "precio": 99.84,
+      "precio": 99.92,
       "moneda": "USD",
-      "tir_pct": 8.44,
-      "duracion_mod": 5.37,
+      "tir_pct": 8.43,
+      "duracion_mod": 5.36,
       "paridad": 1.0,
       "vencimiento": "31/03/2035",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-03-31",
@@ -2301,8 +2202,8 @@
         "capital": 0,
         "total": 3.989
       },
-      "dias_al_proximo_pago": 123,
-      "intereses_corridos": 1.29313736263736,
+      "dias_al_proximo_pago": 120,
+      "intereses_corridos": 1.35889010989011,
       "cupon_actual_pct": 7.978,
       "total_a_cobrar": 160.113,
       "cobro_intereses": 60.113,
@@ -2395,8 +2296,8 @@
           "total": 2.68737
         }
       ],
-      "dias_al_vencimiento": 3045,
-      "rendimiento_periodo_neto_pct": 57.96,
+      "dias_al_vencimiento": 3042,
+      "rendimiento_periodo_neto_pct": 57.83,
       "tir_neta_aprox_pct": 5.63,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON IRSA INV. Y REP. V 31/03/35",
@@ -2405,13 +2306,13 @@
     },
     {
       "ticker": "RUCDD",
-      "precio": 105.2,
+      "precio": 105.5,
       "moneda": "USD",
-      "tir_pct": 9.8,
-      "duracion_mod": 2.76,
+      "tir_pct": 9.72,
+      "duracion_mod": 2.75,
       "paridad": 1.0,
       "vencimiento": "05/12/2030",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2026-12-05",
@@ -2419,8 +2320,8 @@
         "capital": 0,
         "total": 4.875
       },
-      "dias_al_proximo_pago": 7,
-      "intereses_corridos": 4.68852459016394,
+      "dias_al_proximo_pago": 4,
+      "intereses_corridos": 4.76844262295082,
       "cupon_actual_pct": 9.75,
       "total_a_cobrar": 138.75625,
       "cobro_intereses": 38.75625,
@@ -2483,9 +2384,9 @@
           "total": 68.16875
         }
       ],
-      "dias_al_vencimiento": 1468,
-      "rendimiento_periodo_neto_pct": 29.92,
-      "tir_neta_aprox_pct": 6.72,
+      "dias_al_vencimiento": 1465,
+      "rendimiento_periodo_neto_pct": 29.55,
+      "tir_neta_aprox_pct": 6.66,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "MSU ENERGY S.A. REGS 9.75% VTO. 05/12/30",
       "riesgo_puntos": 3.8,
@@ -2493,13 +2394,13 @@
     },
     {
       "ticker": "MGCRD",
-      "precio": 97.3,
+      "precio": 97,
       "moneda": "USD",
-      "tir_pct": 8.34,
-      "duracion_mod": 7.2,
+      "tir_pct": 8.39,
+      "duracion_mod": 7.18,
       "paridad": 1.0,
       "vencimiento": "14/11/2037",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-05-14",
@@ -2507,8 +2408,8 @@
         "capital": 0,
         "total": 3.875
       },
-      "dias_al_proximo_pago": 167,
-      "intereses_corridos": 0.299723756906077,
+      "dias_al_proximo_pago": 164,
+      "intereses_corridos": 0.363950276243094,
       "cupon_actual_pct": 7.75,
       "total_a_cobrar": 185.25,
       "cobro_intereses": 85.25,
@@ -2601,9 +2502,9 @@
           "total": 3.875
         }
       ],
-      "dias_al_vencimiento": 4004,
-      "rendimiento_periodo_neto_pct": 87.53,
-      "tir_neta_aprox_pct": 5.9,
+      "dias_al_vencimiento": 4001,
+      "rendimiento_periodo_neto_pct": 88.11,
+      "tir_neta_aprox_pct": 5.93,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON PAMPA ENERGIA S.A. CL. XXVI V. 14/11/37",
       "riesgo_puntos": 8.2,
@@ -2611,22 +2512,22 @@
     },
     {
       "ticker": "MIC4D",
-      "precio": 105,
+      "precio": 101.2,
       "moneda": "USD",
-      "tir_pct": 1.72,
-      "duracion_mod": 0.64,
+      "tir_pct": 7.74,
+      "duracion_mod": 0.6,
       "paridad": 1.0,
       "vencimiento": "29/07/2027",
-      "fecha_precio": "2026-11-27T17:00",
-      "estado": "OJO: los costos se comen el rendimiento — neto del período <= 0",
+      "fecha_precio": "2026-11-30T17:00",
+      "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-29",
         "interes": 2.079,
         "capital": 0,
         "total": 2.079
       },
-      "dias_al_proximo_pago": 62,
-      "intereses_corridos": 0.677934782608696,
+      "dias_al_proximo_pago": 59,
+      "intereses_corridos": 0.745728260869565,
       "cupon_actual_pct": 2.079,
       "total_a_cobrar": 106.17,
       "cobro_intereses": 6.17,
@@ -2653,9 +2554,9 @@
           "total": 102.057
         }
       ],
-      "dias_al_vencimiento": 243,
-      "rendimiento_periodo_neto_pct": -0.4,
-      "tir_neta_aprox_pct": -0.61,
+      "dias_al_vencimiento": 240,
+      "rendimiento_periodo_neto_pct": 3.33,
+      "tir_neta_aprox_pct": 5.12,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON MIRGOR CL.4 29/07/27 USD",
       "riesgo_puntos": 1.6,
@@ -2663,13 +2564,13 @@
     },
     {
       "ticker": "TLCTD",
-      "precio": 100.4,
+      "precio": 100.95,
       "moneda": "USD",
-      "tir_pct": 9.14,
+      "tir_pct": 9.05,
       "duracion_mod": 5.8,
       "paridad": 1.0,
       "vencimiento": "20/01/2036",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-20",
@@ -2677,8 +2578,8 @@
         "capital": 0,
         "total": 4.25
       },
-      "dias_al_proximo_pago": 53,
-      "intereses_corridos": 3.0258152173913,
+      "dias_al_proximo_pago": 50,
+      "intereses_corridos": 3.09510869565217,
       "cupon_actual_pct": 8.5,
       "total_a_cobrar": 176.5,
       "cobro_intereses": 76.5,
@@ -2771,9 +2672,9 @@
           "total": 4.25
         }
       ],
-      "dias_al_vencimiento": 3340,
-      "rendimiento_periodo_neto_pct": 73.16,
-      "tir_neta_aprox_pct": 6.18,
+      "dias_al_vencimiento": 3337,
+      "rendimiento_periodo_neto_pct": 72.21,
+      "tir_neta_aprox_pct": 6.13,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON TELECOM ARGENTINA S 8,5 % VTO. 20/01/36",
       "riesgo_puntos": 6.8,
@@ -2781,13 +2682,13 @@
     },
     {
       "ticker": "EAC4D",
-      "precio": 99.5,
+      "precio": 97.01,
       "moneda": "USD",
-      "tir_pct": 10.92,
-      "duracion_mod": 5.36,
-      "paridad": 1.0,
+      "tir_pct": 11.44,
+      "duracion_mod": 5.29,
+      "paridad": 0.9,
       "vencimiento": "16/06/2036",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2026-12-16",
@@ -2795,8 +2696,8 @@
         "capital": 0,
         "total": 4.875
       },
-      "dias_al_proximo_pago": 18,
-      "intereses_corridos": 4.39549180327869,
+      "dias_al_proximo_pago": 15,
+      "intereses_corridos": 4.47540983606557,
       "cupon_actual_pct": 9.75,
       "total_a_cobrar": 187.8475,
       "cobro_intereses": 87.8475,
@@ -2889,23 +2790,23 @@
           "total": 4.875
         }
       ],
-      "dias_al_vencimiento": 3488,
-      "rendimiento_periodo_neto_pct": 85.96,
-      "tir_neta_aprox_pct": 6.71,
+      "dias_al_vencimiento": 3485,
+      "rendimiento_periodo_neto_pct": 90.73,
+      "tir_neta_aprox_pct": 7.0,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON MSU GREEN ENERGY S A 9,75 % VTO. 16/6/2036",
-      "riesgo_puntos": 6.4,
+      "riesgo_puntos": 6.3,
       "riesgo_etiqueta": "medio"
     },
     {
       "ticker": "TLCPD",
-      "precio": 101.5,
+      "precio": 101.55,
       "moneda": "USD",
-      "tir_pct": 9.12,
+      "tir_pct": 9.13,
       "duracion_mod": 4.53,
-      "paridad": -1.0,
+      "paridad": 1.0,
       "vencimiento": "28/05/2033",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-05-28",
@@ -2913,9 +2814,9 @@
         "capital": 0,
         "total": 4.625
       },
-      "dias_al_proximo_pago": 181,
-      "intereses_corridos": 0,
-      "cupon_actual_pct": 0.0,
+      "dias_al_proximo_pago": 178,
+      "intereses_corridos": 0.0766574585635359,
+      "cupon_actual_pct": 9.25,
       "total_a_cobrar": 155.5,
       "cobro_intereses": 55.5,
       "cobro_capital": 100,
@@ -3001,8 +2902,8 @@
           "total": 52.3125
         }
       ],
-      "dias_al_vencimiento": 2373,
-      "rendimiento_periodo_neto_pct": 50.9,
+      "dias_al_vencimiento": 2370,
+      "rendimiento_periodo_neto_pct": 50.83,
       "tir_neta_aprox_pct": 6.53,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON TELECOM ARGENTINA SA REGS 9.25% V. 28/05/33",
@@ -3011,13 +2912,13 @@
     },
     {
       "ticker": "VSCVD",
-      "precio": 107.2,
+      "precio": 106.9,
       "moneda": "USD",
-      "tir_pct": 7.92,
-      "duracion_mod": 4.2,
+      "tir_pct": 8.0,
+      "duracion_mod": 4.19,
       "paridad": 1.0,
       "vencimiento": "10/06/2033",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2026-12-10",
@@ -3025,8 +2926,8 @@
         "capital": 0,
         "total": 4.25
       },
-      "dias_al_proximo_pago": 12,
-      "intereses_corridos": 3.97131147540984,
+      "dias_al_proximo_pago": 9,
+      "intereses_corridos": 4.04098360655738,
       "cupon_actual_pct": 8.5,
       "total_a_cobrar": 151.085,
       "cobro_intereses": 51.085,
@@ -3119,9 +3020,9 @@
           "total": 35.445
         }
       ],
-      "dias_al_vencimiento": 2386,
-      "rendimiento_periodo_neto_pct": 38.82,
-      "tir_neta_aprox_pct": 5.15,
+      "dias_al_vencimiento": 2383,
+      "rendimiento_periodo_neto_pct": 39.21,
+      "tir_neta_aprox_pct": 5.2,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "VISTA ENERGY A REGS 8.5% 10/06/33",
       "riesgo_puntos": 5.2,
@@ -3129,13 +3030,13 @@
     },
     {
       "ticker": "DNCAD",
-      "precio": 83.1,
+      "precio": 82.9,
       "moneda": "USD",
-      "tir_pct": 14.84,
-      "duracion_mod": 3.87,
+      "tir_pct": 14.94,
+      "duracion_mod": 3.86,
       "paridad": 0.8,
       "vencimiento": "28/04/2033",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-04-28",
@@ -3143,8 +3044,8 @@
         "capital": 0,
         "total": 4.75
       },
-      "dias_al_proximo_pago": 151,
-      "intereses_corridos": 0.809065934065934,
+      "dias_al_proximo_pago": 148,
+      "intereses_corridos": 0.887362637362637,
       "cupon_actual_pct": 9.5,
       "total_a_cobrar": 152.25095,
       "cobro_intereses": 52.25095,
@@ -3231,9 +3132,9 @@
           "total": 34.92365
         }
       ],
-      "dias_al_vencimiento": 2343,
-      "rendimiento_periodo_neto_pct": 80.46,
-      "tir_neta_aprox_pct": 9.63,
+      "dias_al_vencimiento": 2340,
+      "rendimiento_periodo_neto_pct": 80.9,
+      "tir_neta_aprox_pct": 9.69,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON EMP. DISTRIB. Y COMERC NORTE (EDENOR) 9,5% 28/4/33",
       "riesgo_estres": true,
@@ -3244,11 +3145,11 @@
       "ticker": "PN43D",
       "precio": 106.75,
       "moneda": "USD",
-      "tir_pct": 7.29,
-      "duracion_mod": 6.35,
+      "tir_pct": 7.3,
+      "duracion_mod": 6.34,
       "paridad": 1.0,
       "vencimiento": "15/01/2037",
-      "fecha_precio": "2026-11-27T17:00",
+      "fecha_precio": "2026-11-30T17:00",
       "estado": "ok",
       "proximo_pago": {
         "fecha": "2027-01-15",
@@ -3256,8 +3157,8 @@
         "capital": 0,
         "total": 3.875
       },
-      "dias_al_proximo_pago": 48,
-      "intereses_corridos": 2.86413043478261,
+      "dias_al_proximo_pago": 45,
+      "intereses_corridos": 2.9273097826087,
       "cupon_actual_pct": 7.75,
       "total_a_cobrar": 173.7025,
       "cobro_intereses": 73.7025,
@@ -3350,9 +3251,9 @@
           "total": 3.875
         }
       ],
-      "dias_al_vencimiento": 3701,
+      "dias_al_vencimiento": 3698,
       "rendimiento_periodo_neto_pct": 60.27,
-      "tir_neta_aprox_pct": 4.76,
+      "tir_neta_aprox_pct": 4.77,
       "costos_usados": "entrada 0.51% + cobros 1.0% (Bull Market - Digital Account (tarifa estándar))",
       "descripcion": "ON PAN AMERICAN ENERGY S.L 7,75 % V. 15/01/2037",
       "riesgo_puntos": 7.3,
