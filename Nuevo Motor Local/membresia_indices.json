@@ -1,2128 +1,2130 @@
 {
- "fuente": "Yahoo Finance (Bolsas) + Wikipedia (SPY/QQQ/DIA) + Tabla Manual (Locales)",
- "fecha_extraccion": "2026-10-28",
- "membresia": {
-  "AAPL": [
-   "SPY",
-   "QQQ",
-   "DIA",
-   "^IXIC"
-  ],
-  "MSFT": [
-   "SPY",
-   "QQQ",
-   "DIA",
-   "^IXIC"
-  ],
-  "GOOGL": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "META": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "AMZN": [
-   "SPY",
-   "QQQ",
-   "DIA",
-   "^IXIC"
-  ],
-  "ADBE": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "CRM": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "ACN": [
-   "SPY",
-   "^NYA"
-  ],
-  "SAP": [
-   "^GDAXI",
-   "^NYA"
-  ],
-  "ORCL": [
-   "SPY",
-   "^NYA"
-  ],
-  "IBM": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "CSCO": [
-   "SPY",
-   "QQQ",
-   "DIA",
-   "^IXIC"
-  ],
-  "GRMN": [
-   "SPY",
-   "^NYA"
-  ],
-  "MSI": [
-   "SPY",
-   "^NYA"
-  ],
-  "EA": [
-   "^IXIC"
-  ],
-  "HPQ": [
-   "SPY",
-   "^NYA"
-  ],
-  "BIDU": [
-   "^HSI",
-   "^IXIC"
-  ],
-  "BABA": [
-   "^HSI",
-   "^NYA"
-  ],
-  "PDD": [],
-  "SATL": [
-   "^IXIC"
-  ],
-  "ANET": [
-   "SPY",
-   "^NYA"
-  ],
-  "NVDA": [
-   "SPY",
-   "QQQ",
-   "DIA",
-   "^IXIC"
-  ],
-  "AMD": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "TSM": [
-   "^TWII",
-   "^NYA"
-  ],
-  "AVGO": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "ASML": [
-   "QQQ",
-   "^AEX",
-   "^IXIC"
-  ],
-  "MU": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "INTC": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "AMAT": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "TXN": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "MRVL": [
-   "QQQ",
-   "SPY",
-   "^IXIC"
-  ],
-  "ARM": [
-   "QQQ",
-   "^IXIC"
-  ],
-  "QCOM": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "LRCX": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "ADI": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "SMH": [],
-  "SNDK": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "PLTR": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "SNOW": [
-   "^NYA"
-  ],
-  "CRWD": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "PANW": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "SHOP": [
-   "QQQ",
-   "^IXIC"
-  ],
-  "ZM": [
-   "^IXIC"
-  ],
-  "DOCU": [
-   "^IXIC"
-  ],
-  "PATH": [
-   "^NYA"
-  ],
-  "SPOT": [
-   "^NYA"
-  ],
-  "NFLX": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "SNAP": [
-   "^NYA"
-  ],
-  "PINS": [
-   "^NYA"
-  ],
-  "SE": [
-   "^NYA"
-  ],
-  "NOW": [
-   "SPY",
-   "^NYA"
-  ],
-  "TEM": [
-   "^IXIC"
-  ],
-  "GLOB": [
-   "^NYA"
-  ],
-  "NBIS": [
-   "^IXIC",
-   "QQQ"
-  ],
-  "VZ": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "T": [
-   "SPY",
-   "^NYA"
-  ],
-  "AMX": [
-   "^MXX",
-   "^NYA"
-  ],
-  "TMUS": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "PG": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "KO": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "PEP": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "MO": [
-   "SPY",
-   "^NYA"
-  ],
-  "WMT": [
-   "SPY",
-   "DIA",
-   "QQQ",
-   "^IXIC"
-  ],
-  "TGT": [
-   "SPY",
-   "^NYA"
-  ],
-  "MDLZ": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "HSY": [
-   "SPY",
-   "^NYA"
-  ],
-  "UL": [
-   "^NYA",
-   "^FTSE",
-   "^AEX"
-  ],
-  "CL": [
-   "SPY",
-   "^NYA"
-  ],
-  "COST": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "KMB": [
-   "SPY",
-   "^NYA"
-  ],
-  "PM": [
-   "SPY",
-   "^NYA"
-  ],
-  "ABEV": [
-   "^BVSP",
-   "^NYA"
-  ],
-  "MCD": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "SBUX": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "NKE": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "ANF": [
-   "^NYA"
-  ],
-  "EBAY": [
-   "SPY",
-   "^IXIC"
-  ],
-  "URBN": [
-   "^IXIC"
-  ],
-  "ORLY": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "ETSY": [
-   "^NYA"
-  ],
-  "TM": [
-   "^N225",
-   "^NYA"
-  ],
-  "HMC": [
-   "^N225",
-   "^NYA"
-  ],
-  "NSANY": [
-   "^N225"
-  ],
-  "GM": [
-   "SPY",
-   "^NYA"
-  ],
-  "ARCO": [
-   "^NYA"
-  ],
-  "HD": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "RACE": [
-   "FTSEMIB.MI",
-   "^NYA"
-  ],
-  "TSLA": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "UBER": [
-   "SPY",
-   "^NYA"
-  ],
-  "RBLX": [
-   "^NYA"
-  ],
-  "TRIP": [
-   "^IXIC"
-  ],
-  "ABNB": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "NIO": [
-   "^HSI",
-   "^NYA"
-  ],
-  "MELI": [
-   "QQQ",
-   "^IXIC"
-  ],
-  "TCOM": [
-   "^HSI",
-   "^IXIC"
-  ],
-  "DIS": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "JMIA": [
-   "^NYA"
-  ],
-  "JNJ": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "LLY": [
-   "SPY",
-   "^NYA"
-  ],
-  "NVO": [
-   "^OMXC25",
-   "^NYA"
-  ],
-  "AMGN": [
-   "SPY",
-   "QQQ",
-   "DIA",
-   "^IXIC"
-  ],
-  "UNH": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "PFE": [
-   "SPY",
-   "^NYA"
-  ],
-  "ABT": [
-   "SPY",
-   "^NYA"
-  ],
-  "CVS": [
-   "SPY",
-   "^NYA"
-  ],
-  "ABBV": [
-   "SPY",
-   "^NYA"
-  ],
-  "TMO": [
-   "SPY",
-   "^NYA"
-  ],
-  "AZN": [
-   "^FTSE",
-   "^NYA"
-  ],
-  "CAH": [
-   "SPY",
-   "^NYA"
-  ],
-  "ISRG": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "MRNA": [
-   "SPY",
-   "^IXIC"
-  ],
-  "NVS": [
-   "^SSMI",
-   "^NYA"
-  ],
-  "PHG": [
-   "^AEX",
-   "^NYA"
-  ],
-  "MRK": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "GILD": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "BMY": [
-   "SPY",
-   "^NYA"
-  ],
-  "HIMS": [
-   "^NYA"
-  ],
-  "LMT": [
-   "SPY",
-   "^NYA"
-  ],
-  "RTX": [
-   "SPY",
-   "^NYA"
-  ],
-  "BA": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "HON": [
-   "SPY",
-   "QQQ",
-   "DIA",
-   "^IXIC"
-  ],
-  "ITA": [],
-  "RKLB": [
-   "^IXIC",
-   "QQQ"
-  ],
-  "ONDS": [
-   "^IXIC"
-  ],
-  "CAT": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "GE": [
-   "SPY",
-   "^NYA"
-  ],
-  "UAL": [
-   "SPY",
-   "^IXIC"
-  ],
-  "F": [
-   "SPY",
-   "^NYA"
-  ],
-  "AAL": [
-   "^IXIC"
-  ],
-  "UNP": [
-   "SPY",
-   "^NYA"
-  ],
-  "FDX": [
-   "SPY",
-   "^NYA"
-  ],
-  "PCAR": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "MMM": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "PAC": [
-   "^NYA"
-  ],
-  "GT": [
-   "^IXIC"
-  ],
-  "DOW": [
-   "SPY",
-   "^NYA"
-  ],
-  "PBI": [
-   "^NYA"
-  ],
-  "OXY": [
-   "SPY",
-   "^NYA"
-  ],
-  "XOM": [
-   "SPY",
-   "^NYA"
-  ],
-  "CVX": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "PSX": [
-   "SPY",
-   "^NYA"
-  ],
-  "YPF": [
-   "^MERV",
-   "^NYA"
-  ],
-  "VIST": [
-   "^MXX",
-   "^NYA"
-  ],
-  "VST": [
-   "SPY",
-   "^NYA"
-  ],
-  "PBR": [
-   "^NYA"
-  ],
-  "OKLO": [
-   "^NYA"
-  ],
-  "BP": [
-   "^FTSE",
-   "^NYA"
-  ],
-  "E": [
-   "FTSEMIB.MI",
-   "^NYA"
-  ],
-  "SHEL": [
-   "^FTSE",
-   "^NYA"
-  ],
-  "HAL": [
-   "SPY",
-   "^NYA"
-  ],
-  "SLB": [
-   "SPY",
-   "^NYA"
-  ],
-  "COP": [
-   "SPY",
-   "^NYA"
-  ],
-  "GPRK": [
-   "^NYA"
-  ],
-  "CEG": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "FSLR": [
-   "SPY",
-   "^IXIC"
-  ],
-  "NEE": [
-   "SPY",
-   "^NYA"
-  ],
-  "PAAS": [
-   "^NYA"
-  ],
-  "GLD": [],
-  "SLV": [],
-  "HMY": [
-   "^NYA"
-  ],
-  "COPX": [],
-  "URA": [],
-  "VALE": [
-   "^BVSP",
-   "^NYA"
-  ],
-  "LAC": [
-   "^NYA"
-  ],
-  "RIO": [
-   "^FTSE",
-   "^AXJO",
-   "^NYA"
-  ],
-  "GFI": [
-   "^NYA"
-  ],
-  "GGB": [
-   "^BVSP",
-   "^NYA"
-  ],
-  "FCX": [
-   "SPY",
-   "^NYA"
-  ],
-  "HL": [
-   "^NYA"
-  ],
-  "NEM": [
-   "SPY",
-   "^NYA"
-  ],
-  "NXE": [
-   "^GSPTSE",
-   "^NYA"
-  ],
-  "GOLD": [
-   "^GSPTSE",
-   "^NYA"
-  ],
-  "MUX": [
-   "^NYA"
-  ],
-  "CCJ": [
-   "^GSPTSE",
-   "^NYA"
-  ],
-  "BHP": [
-   "^FTSE",
-   "^AXJO",
-   "^NYA"
-  ],
-  "MP": [
-   "^NYA"
-  ],
-  "JPM": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "AXP": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "MA": [
-   "SPY",
-   "^NYA"
-  ],
-  "V": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "PYPL": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "AIG": [
-   "SPY",
-   "^NYA"
-  ],
-  "BRK-B": [
-   "SPY",
-   "^NYA"
-  ],
-  "AEG": [
-   "^AEX",
-   "^NYA"
-  ],
-  "WFC": [
-   "SPY",
-   "^NYA"
-  ],
-  "BK": [
-   "^NYA"
-  ],
-  "BCS": [
-   "^FTSE",
-   "^NYA"
-  ],
-  "HSBC": [
-   "^NYA",
-   "^FTSE",
-   "^HSI"
-  ],
-  "LYG": [
-   "^FTSE",
-   "^NYA"
-  ],
-  "ING": [
-   "^AEX",
-   "^NYA"
-  ],
-  "GS": [
-   "SPY",
-   "DIA",
-   "^NYA"
-  ],
-  "BX": [
-   "SPY",
-   "^NYA"
-  ],
-  "BAC": [
-   "SPY",
-   "^NYA"
-  ],
-  "MUFG": [
-   "^N225",
-   "^NYA"
-  ],
-  "SAN": [
-   "^IBEX",
-   "^NYA"
-  ],
-  "GGAL": [
-   "^MERV",
-   "^IXIC"
-  ],
-  "ITUB": [
-   "^BVSP",
-   "^NYA"
-  ],
-  "BBD": [
-   "^BVSP",
-   "^NYA"
-  ],
-  "BBAR": [
-   "^MERV",
-   "^NYA"
-  ],
-  "IBN": [
-   "^NYA"
-  ],
-  "NU": [
-   "^NYA"
-  ],
-  "XP": [
-   "^BVSP",
-   "^IXIC"
-  ],
-  "PAGS": [
-   "^BVSP",
-   "^NYA"
-  ],
-  "C": [
-   "SPY",
-   "^NYA"
-  ],
-  "SCHW": [
-   "SPY",
-   "^NYA"
-  ],
-  "USB": [
-   "SPY"
-  ],
-  "IBKR": [
-   "SPY"
-  ],
-  "DAL": [
-   "SPY"
-  ],
-  "BIIB": [
-   "SPY"
-  ],
-  "SYY": [
-   "SPY"
-  ],
-  "MDT": [
-   "SPY"
-  ],
-  "MS": [
-   "SPY"
-  ],
-  "O": [
-   "SPY"
-  ],
-  "AVY": [
-   "SPY"
-  ],
-  "SWKS": [
-   "SPY"
-  ],
-  "IP": [
-   "SPY"
-  ],
-  "LVS": [
-   "SPY"
-  ],
-  "KLAC": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "DECK": [
-   "SPY"
-  ],
-  "IFF": [
-   "SPY"
-  ],
-  "SNA": [
-   "SPY"
-  ],
-  "NUE": [
-   "SPY"
-  ],
-  "PLD": [
-   "SPY"
-  ],
-  "EFX": [
-   "SPY"
-  ],
-  "DE": [
-   "SPY"
-  ],
-  "DHR": [
-   "SPY"
-  ],
-  "LIN": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "SPGI": [
-   "SPY"
-  ],
-  "TJX": [
-   "SPY"
-  ],
-  "JCI": [
-   "SPY"
-  ],
-  "ADP": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "ECL": [
-   "SPY"
-  ],
-  "SHW": [
-   "SPY",
-   "DIA"
-  ],
-  "ROST": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "VRTX": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "DD": [
-   "SPY"
-  ],
-  "HOOD": [
-   "SPY"
-  ],
-  "GEV": [
-   "SPY"
-  ],
-  "DELL": [
-   "SPY"
-  ],
-  "GLW": [
-   "SPY"
-  ],
-  "WDC": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "FISV": [
-   "SPY"
-  ],
-  "A": [
-   "SPY"
-  ],
-  "ACGL": [
-   "SPY"
-  ],
-  "ADM": [
-   "SPY"
-  ],
-  "ADSK": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "AEE": [
-   "SPY"
-  ],
-  "AEP": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "AES": [],
-  "AFL": [
-   "SPY"
-  ],
-  "AIZ": [
-   "SPY"
-  ],
-  "AJG": [
-   "SPY"
-  ],
-  "AKAM": [
-   "SPY"
-  ],
-  "ALB": [
-   "SPY"
-  ],
-  "ALGN": [
-   "SPY"
-  ],
-  "ALL": [
-   "SPY"
-  ],
-  "ALLE": [
-   "SPY"
-  ],
-  "AMCR": [
-   "SPY"
-  ],
-  "AME": [
-   "SPY"
-  ],
-  "AMP": [
-   "SPY"
-  ],
-  "AMT": [
-   "SPY"
-  ],
-  "AON": [
-   "SPY"
-  ],
-  "AOS": [
-   "SPY"
-  ],
-  "APA": [
-   "SPY"
-  ],
-  "APD": [
-   "SPY"
-  ],
-  "APH": [
-   "SPY"
-  ],
-  "APO": [
-   "SPY"
-  ],
-  "APP": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "APTV": [
-   "SPY"
-  ],
-  "ARE": [
-   "SPY"
-  ],
-  "ARES": [
-   "SPY"
-  ],
-  "ATO": [
-   "SPY"
-  ],
-  "AVB": [],
-  "AWK": [
-   "SPY"
-  ],
-  "AXON": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "AZO": [
-   "SPY"
-  ],
-  "BAX": [
-   "SPY"
-  ],
-  "BBY": [
-   "SPY"
-  ],
-  "BDX": [
-   "SPY"
-  ],
-  "BEN": [
-   "SPY"
-  ],
-  "BKR": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "BLDR": [],
-  "BLK": [
-   "SPY"
-  ],
-  "BR": [
-   "SPY"
-  ],
-  "BRO": [
-   "SPY"
-  ],
-  "BSX": [
-   "SPY"
-  ],
-  "BXP": [
-   "SPY"
-  ],
-  "CAG": [],
-  "CARR": [
-   "SPY"
-  ],
-  "CB": [
-   "SPY"
-  ],
-  "CBOE": [
-   "SPY"
-  ],
-  "CCI": [
-   "SPY"
-  ],
-  "CCL": [
-   "SPY"
-  ],
-  "CDNS": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "CDW": [
-   "SPY"
-  ],
-  "CF": [
-   "SPY"
-  ],
-  "CFG": [
-   "SPY"
-  ],
-  "CHD": [
-   "SPY"
-  ],
-  "CHRW": [
-   "SPY"
-  ],
-  "CHTR": [
-   "SPY"
-  ],
-  "CI": [
-   "SPY"
-  ],
-  "CINF": [
-   "SPY"
-  ],
-  "CLX": [
-   "SPY"
-  ],
-  "CMCSA": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "CME": [
-   "SPY"
-  ],
-  "CMG": [
-   "SPY"
-  ],
-  "CMI": [
-   "SPY"
-  ],
-  "CMS": [
-   "SPY"
-  ],
-  "CNC": [
-   "SPY"
-  ],
-  "CNP": [
-   "SPY"
-  ],
-  "COF": [
-   "SPY"
-  ],
-  "COO": [
-   "SPY"
-  ],
-  "COR": [
-   "SPY"
-  ],
-  "CPB": [],
-  "CPRT": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "CPT": [
-   "SPY"
-  ],
-  "CRH": [
-   "SPY"
-  ],
-  "CRL": [
-   "SPY"
-  ],
-  "CSGP": [
-   "SPY"
-  ],
-  "CSX": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "CTAS": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "CTSH": [
-   "SPY"
-  ],
-  "CTVA": [],
-  "CVNA": [
-   "SPY"
-  ],
-  "D": [
-   "SPY"
-  ],
-  "DASH": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "DDOG": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "DG": [
-   "SPY"
-  ],
-  "DGX": [
-   "SPY"
-  ],
-  "DHI": [
-   "SPY"
-  ],
-  "DLR": [
-   "SPY"
-  ],
-  "DLTR": [
-   "SPY"
-  ],
-  "DOC": [
-   "SPY"
-  ],
-  "DOV": [
-   "SPY"
-  ],
-  "DPZ": [
-   "SPY"
-  ],
-  "DRI": [
-   "SPY"
-  ],
-  "DTE": [
-   "SPY"
-  ],
-  "DUK": [
-   "SPY"
-  ],
-  "DVA": [
-   "SPY"
-  ],
-  "DVN": [
-   "SPY"
-  ],
-  "DXCM": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "ED": [
-   "SPY"
-  ],
-  "EIX": [
-   "SPY"
-  ],
-  "EL": [
-   "SPY"
-  ],
-  "EME": [
-   "SPY"
-  ],
-  "EMR": [
-   "SPY"
-  ],
-  "EOG": [
-   "SPY"
-  ],
-  "EPAM": [],
-  "EQIX": [
-   "SPY"
-  ],
-  "EQR": [],
-  "EQT": [
-   "SPY"
-  ],
-  "ERIE": [
-   "SPY"
-  ],
-  "ES": [
-   "SPY"
-  ],
-  "ESS": [
-   "SPY"
-  ],
-  "ETN": [
-   "SPY"
-  ],
-  "ETR": [
-   "SPY"
-  ],
-  "EVRG": [
-   "SPY"
-  ],
-  "EW": [
-   "SPY"
-  ],
-  "EXC": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "EXPD": [
-   "SPY"
-  ],
-  "EXPE": [
-   "SPY"
-  ],
-  "EXR": [
-   "SPY"
-  ],
-  "FANG": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "FAST": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "FDS": [
-   "SPY"
-  ],
-  "FE": [
-   "SPY"
-  ],
-  "FFIV": [
-   "SPY"
-  ],
-  "FICO": [
-   "SPY"
-  ],
-  "FIS": [
-   "SPY"
-  ],
-  "FITB": [
-   "SPY"
-  ],
-  "FIX": [
-   "SPY"
-  ],
-  "FOX": [
-   "SPY"
-  ],
-  "FOXA": [
-   "SPY"
-  ],
-  "FRT": [
-   "SPY"
-  ],
-  "FTNT": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "FTV": [
-   "SPY"
-  ],
-  "GD": [
-   "SPY"
-  ],
-  "GDDY": [
-   "SPY"
-  ],
-  "GEHC": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "GIS": [
-   "SPY"
-  ],
-  "GNRC": [
-   "SPY"
-  ],
-  "GOOG": [
-   "SPY"
-  ],
-  "GPC": [
-   "SPY"
-  ],
-  "GPN": [
-   "SPY"
-  ],
-  "GWW": [
-   "SPY"
-  ],
-  "HAS": [
-   "SPY"
-  ],
-  "HBAN": [
-   "SPY"
-  ],
-  "HCA": [
-   "SPY"
-  ],
-  "HIG": [
-   "SPY"
-  ],
-  "HII": [
-   "SPY"
-  ],
-  "HLT": [
-   "SPY"
-  ],
-  "HOLX": [],
-  "HPE": [
-   "SPY"
-  ],
-  "HRL": [
-   "SPY"
-  ],
-  "HSIC": [
-   "SPY"
-  ],
-  "HUBB": [
-   "SPY"
-  ],
-  "HUM": [
-   "SPY"
-  ],
-  "ICE": [
-   "SPY"
-  ],
-  "IDXX": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "IEX": [
-   "SPY"
-  ],
-  "INCY": [
-   "SPY"
-  ],
-  "INTU": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "INVH": [
-   "SPY"
-  ],
-  "IQV": [
-   "SPY"
-  ],
-  "IR": [
-   "SPY"
-  ],
-  "IRM": [
-   "SPY"
-  ],
-  "IT": [
-   "SPY"
-  ],
-  "ITW": [
-   "SPY"
-  ],
-  "IVZ": [
-   "SPY"
-  ],
-  "JBHT": [
-   "SPY"
-  ],
-  "JBL": [
-   "SPY"
-  ],
-  "JKHY": [
-   "SPY"
-  ],
-  "KEY": [
-   "SPY"
-  ],
-  "KEYS": [
-   "SPY"
-  ],
-  "KHC": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "KIM": [
-   "SPY"
-  ],
-  "KMI": [
-   "SPY"
-  ],
-  "KR": [
-   "SPY"
-  ],
-  "KVUE": [],
-  "L": [
-   "SPY"
-  ],
-  "LDOS": [
-   "SPY"
-  ],
-  "LH": [
-   "SPY"
-  ],
-  "LII": [
-   "SPY"
-  ],
-  "LNT": [
-   "SPY"
-  ],
-  "LOW": [
-   "SPY"
-  ],
-  "LULU": [
-   "SPY"
-  ],
-  "LUV": [
-   "SPY"
-  ],
-  "LW": [],
-  "LYB": [
-   "SPY"
-  ],
-  "LYV": [
-   "SPY"
-  ],
-  "MAA": [
-   "SPY"
-  ],
-  "MAR": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "MAS": [
-   "SPY"
-  ],
-  "MCHP": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "MCK": [
-   "SPY"
-  ],
-  "MCO": [
-   "SPY"
-  ],
-  "MET": [
-   "SPY"
-  ],
-  "MGM": [
-   "SPY"
-  ],
-  "MKC": [
-   "SPY"
-  ],
-  "MLM": [
-   "SPY"
-  ],
-  "MNST": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "MOH": [],
-  "MPC": [
-   "SPY"
-  ],
-  "MPWR": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "MSCI": [
-   "SPY"
-  ],
-  "MTB": [
-   "SPY"
-  ],
-  "MTCH": [],
-  "MTD": [
-   "SPY"
-  ],
-  "NCLH": [
-   "SPY"
-  ],
-  "NDAQ": [
-   "SPY"
-  ],
-  "NDSN": [
-   "SPY"
-  ],
-  "NI": [
-   "SPY"
-  ],
-  "NOC": [
-   "SPY"
-  ],
-  "NRG": [
-   "SPY"
-  ],
-  "NSC": [
-   "SPY"
-  ],
-  "NTAP": [
-   "SPY"
-  ],
-  "NTRS": [
-   "SPY"
-  ],
-  "NVR": [
-   "SPY"
-  ],
-  "NWS": [
-   "SPY"
-  ],
-  "NWSA": [
-   "SPY"
-  ],
-  "NXPI": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "ODFL": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "OKE": [
-   "SPY"
-  ],
-  "OMC": [
-   "SPY"
-  ],
-  "ON": [
-   "SPY"
-  ],
-  "OTIS": [
-   "SPY"
-  ],
-  "PAYC": [],
-  "PAYX": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "PCG": [
-   "SPY"
-  ],
-  "PEG": [
-   "SPY"
-  ],
-  "PFG": [
-   "SPY"
-  ],
-  "PGR": [
-   "SPY"
-  ],
-  "PH": [
-   "SPY"
-  ],
-  "PHM": [
-   "SPY"
-  ],
-  "PKG": [
-   "SPY"
-  ],
-  "PNC": [
-   "SPY"
-  ],
-  "PNR": [
-   "SPY"
-  ],
-  "PNW": [
-   "SPY"
-  ],
-  "PODD": [
-   "SPY"
-  ],
-  "POOL": [],
-  "PPG": [
-   "SPY"
-  ],
-  "PPL": [
-   "SPY"
-  ],
-  "PRU": [
-   "SPY"
-  ],
-  "PSA": [
-   "SPY"
-  ],
-  "PTC": [
-   "SPY"
-  ],
-  "PWR": [
-   "SPY"
-  ],
-  "Q": [
-   "SPY"
-  ],
-  "RCL": [
-   "SPY"
-  ],
-  "REGN": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "RF": [
-   "SPY"
-  ],
-  "RJF": [
-   "SPY"
-  ],
-  "RL": [
-   "SPY"
-  ],
-  "RMD": [
-   "SPY"
-  ],
-  "ROK": [
-   "SPY"
-  ],
-  "ROL": [
-   "SPY"
-  ],
-  "ROP": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "RSG": [
-   "SPY"
-  ],
-  "SBAC": [
-   "SPY"
-  ],
-  "SJM": [
-   "SPY"
-  ],
-  "SMCI": [
-   "SPY"
-  ],
-  "SNPS": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "SO": [
-   "SPY"
-  ],
-  "SOLV": [
-   "SPY"
-  ],
-  "SPG": [
-   "SPY"
-  ],
-  "SRE": [
-   "SPY"
-  ],
-  "STE": [
-   "SPY"
-  ],
-  "STLD": [
-   "SPY"
-  ],
-  "STT": [
-   "SPY"
-  ],
-  "STX": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "STZ": [
-   "SPY"
-  ],
-  "SW": [
-   "SPY"
-  ],
-  "SWK": [
-   "SPY"
-  ],
-  "SYK": [
-   "SPY"
-  ],
-  "TAP": [],
-  "TDG": [
-   "SPY"
-  ],
-  "TDY": [
-   "SPY"
-  ],
-  "TECH": [],
-  "TEL": [
-   "SPY"
-  ],
-  "TER": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "TKO": [
-   "SPY"
-  ],
-  "TPL": [
-   "SPY"
-  ],
-  "TRGP": [
-   "SPY"
-  ],
-  "TRMB": [
-   "SPY"
-  ],
-  "TROW": [
-   "SPY"
-  ],
-  "TRV": [
-   "SPY",
-   "DIA"
-  ],
-  "TSCO": [
-   "SPY"
-  ],
-  "TSN": [
-   "SPY"
-  ],
-  "TTD": [],
-  "TTWO": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "TYL": [
-   "SPY"
-  ],
-  "UDR": [
-   "SPY"
-  ],
-  "UHS": [
-   "SPY"
-  ],
-  "ULTA": [
-   "SPY"
-  ],
-  "UPS": [
-   "SPY"
-  ],
-  "URI": [
-   "SPY"
-  ],
-  "VICI": [
-   "SPY"
-  ],
-  "VLO": [
-   "SPY"
-  ],
-  "VLTO": [
-   "SPY"
-  ],
-  "VMC": [
-   "SPY"
-  ],
-  "VRSK": [
-   "SPY"
-  ],
-  "VRSN": [
-   "SPY"
-  ],
-  "VTR": [
-   "SPY"
-  ],
-  "VTRS": [
-   "SPY"
-  ],
-  "WAB": [
-   "SPY"
-  ],
-  "WAT": [
-   "SPY"
-  ],
-  "WDAY": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "WEC": [
-   "SPY"
-  ],
-  "WM": [
-   "SPY"
-  ],
-  "WMB": [
-   "SPY"
-  ],
-  "WSM": [
-   "SPY"
-  ],
-  "WST": [
-   "SPY"
-  ],
-  "WTW": [
-   "SPY"
-  ],
-  "WY": [
-   "SPY"
-  ],
-  "WYNN": [
-   "SPY"
-  ],
-  "XEL": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "XYL": [
-   "SPY"
-  ],
-  "YUM": [
-   "SPY"
-  ],
-  "ZBH": [
-   "SPY"
-  ],
-  "ZBRA": [
-   "SPY"
-  ],
-  "ZTS": [
-   "SPY"
-  ],
-  "COIN": [
-   "SPY"
-  ],
-  "MOS": [
-   "SPY"
-  ],
-  "BKNG": [
-   "SPY",
-   "QQQ",
-   "^IXIC"
-  ],
-  "HWM": [
-   "SPY"
-  ],
-  "WELL": [
-   "SPY"
-  ],
-  "XYZ": [
-   "SPY"
-  ],
-  "MRSH": [
-   "SPY"
-  ],
-  "BG": [
-   "SPY"
-  ],
-  "BNY": [
-   "SPY"
-  ],
-  "BALL": [
-   "SPY"
-  ],
-  "BE": [
-   "SPY"
-  ],
-  "BF-B": [
-   "SPY"
-  ],
-  "CASY": [
-   "SPY"
-  ],
-  "CBRE": [
-   "SPY"
-  ],
-  "CIEN": [
-   "SPY"
-  ],
-  "COHR": [
-   "SPY"
-  ],
-  "CPAY": [
-   "SPY"
-  ],
-  "ECHO": [
-   "SPY"
-  ],
-  "EG": [
-   "SPY"
-  ],
-  "ELV": [
-   "SPY"
-  ],
-  "EXE": [
-   "SPY"
-  ],
-  "FDXF": [
-   "SPY"
-  ],
-  "FERG": [
-   "SPY"
-  ],
-  "FLEX": [
-   "SPY"
-  ],
-  "GEN": [
-   "SPY"
-  ],
-  "GL": [
-   "SPY"
-  ],
-  "HONA": [
-   "SPY"
-  ],
-  "HST": [
-   "SPY"
-  ],
-  "ILMN": [
-   "SPY"
-  ],
-  "J": [
-   "SPY"
-  ],
-  "KDP": [
-   "SPY"
-  ],
-  "KKR": [
-   "SPY"
-  ],
-  "LEN": [
-   "SPY"
-  ],
-  "LHX": [
-   "SPY"
-  ],
-  "LITE": [
-   "SPY"
-  ],
-  "P": [
-   "SPY"
-  ],
-  "RDDT": [
-   "SPY"
-  ],
-  "REG": [
-   "SPY"
-  ],
-  "RVTY": [
-   "SPY"
-  ],
-  "SKYD": [
-   "SPY"
-  ],
-  "SYF": [
-   "SPY"
-  ],
-  "TFC": [
-   "SPY"
-  ],
-  "TPR": [
-   "SPY"
-  ],
-  "TT": [
-   "SPY"
-  ],
-  "TWLO": [
-   "SPY"
-  ],
-  "TXT": [
-   "SPY"
-  ],
-  "VEEV": [
-   "SPY"
-  ],
-  "VMRK": [
-   "SPY"
-  ],
-  "VRT": [
-   "SPY"
-  ],
-  "VYLR": [
-   "SPY"
-  ],
-  "WRB": [
-   "SPY"
-  ],
-  "MSTR": [
-   "QQQ",
-   "^IXIC"
-  ],
-  "OKTA": [
-   "SPY"
-  ],
-  "SN": [
-   "SPY"
-  ],
-  "RKT": [
-   "SPY"
-  ]
- },
- "nota_08092026": "Se agregaron 36 CEDEARs de BYMA que faltaban. La membresia del S&P se verifico contra la matriz SP del panel de pruebas al 2026-08-07, que es la misma fuente que usa el backtest. Solo se marco SPY: la pertenencia a Dow y Nasdaq-100 no se verifico y el motor no la usa (filtro_indice = SPY).",
- "nota_09092026": "Se agregaron 318 miembros del S&P que faltaban, para que el motor rankee sobre el indice completo (467) y no sobre los 147 que estaban en el snapshot. No son CEDEARs: entran al ranking, no a la operatoria.",
- "nota_09092026b": "Se marcaron COIN y MOS como miembros del S&P. Estaban en el archivo de precios, tienen balance de la SEC y tienen CEDEAR, y la matriz SP del panel de pruebas los marca como miembros al 2026-08-07, pero la marca no se habia copiado aca, asi que el motor no los rankeaba. Verificado el 09/09/2026 comparando los 467 marcados SPY contra la ultima fila de la matriz SP del panel: las unicas cuatro diferencias eran BG, BNY, COIN y MOS; BG y BNY quedan afuera porque no tienen CEDEAR.",
- "nota_11092026": "Se marco BKNG (Booking) como miembro del S&P. Faltaba por la misma falla del nombre viejo: el panel de pruebas lo tiene como PCLN con la marca apagada, y membresia_indices.json se construyo desde esa matriz. Booking es miembro del S&P 500, tiene CEDEAR en BYMA (ratio 700) y desde el 10/09/2026 tiene balances en piotroski_sec.csv (8 ejercicios, el ultimo del 18/02/2026).",
- "nota_11092026b": "Se marcaron HWM, WELL, XYZ, MRSH y MRVL como miembros del S&P. Salieron de cruzar la lista OFICIAL de constituyentes del S&P 500 (503 papeles) contra el PDF de CEDEARs de BYMA: de los 156 miembros del indice con CEDEAR, estos cinco no estaban completos en el sistema. MRVL ya estaba en el archivo de precios y solo le faltaba la marca. WELL (fondo inmobiliario de salud) y MRSH (corretaje de seguros) son de los rubros defensivos, que tienen menos del 10% de cobertura de CEDEARs y son los que amortiguan el año malo. MRSH es el nombre nuevo de Marsh & McLennan, que BYMA todavia lista como MMC.",
- "nota_spy": "28/10/2026. SPY: igualada a la lista oficial de 503 (Historial/sp500_constituents_2026-10-28.csv). DIA: igualada a los 30 del Dow (se agregan TRV y SHW). QQQ: se agregan 47 papeles de la foto que estan en el Nasdaq-100 segun la composicion de junio de 2026 (chartrow.com) y se saca EA; no se pudo confirmar a quien reemplazo SpaceX el 07/07/2026. WMT pasa de ^NYA a ^IXIC (se mudo al Nasdaq). Los indices extranjeros (^FTSE, ^HSI, etc.) no se revisaron. Todo papel con QQQ lleva tambien ^IXIC (Nasdaq Composite).",
- "nota_12122026": "12/12/2026. SPY: salen KVUE (04/11, reemplazada por OKTA), AES (02/12, por SN) y TECH (04/12, por RKT), segun los comunicados de S&P Dow Jones Indices del 30/10, 23/11 y 01/12/2026. Anunciado para el 21/12/2026: entran LNG y ROIV, salen ARE y MOS (no aplicado todavia)."
+  "fuente": "Yahoo Finance (Bolsas) + Wikipedia (SPY/QQQ/DIA) + Tabla Manual (Locales)",
+  "fecha_extraccion": "2026-10-28",
+  "membresia": {
+    "AAPL": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "^IXIC"
+    ],
+    "MSFT": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "^IXIC"
+    ],
+    "GOOGL": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "META": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "AMZN": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "^IXIC"
+    ],
+    "ADBE": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "CRM": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "ACN": [
+      "SPY",
+      "^NYA"
+    ],
+    "SAP": [
+      "^GDAXI",
+      "^NYA"
+    ],
+    "ORCL": [
+      "SPY",
+      "^NYA"
+    ],
+    "IBM": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "CSCO": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "^IXIC"
+    ],
+    "GRMN": [
+      "SPY",
+      "^NYA"
+    ],
+    "MSI": [
+      "SPY",
+      "^NYA"
+    ],
+    "EA": [
+      "^IXIC"
+    ],
+    "HPQ": [
+      "SPY",
+      "^NYA"
+    ],
+    "BIDU": [
+      "^HSI",
+      "^IXIC"
+    ],
+    "BABA": [
+      "^HSI",
+      "^NYA"
+    ],
+    "PDD": [],
+    "SATL": [
+      "^IXIC"
+    ],
+    "ANET": [
+      "SPY",
+      "^NYA"
+    ],
+    "NVDA": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "^IXIC"
+    ],
+    "AMD": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "TSM": [
+      "^TWII",
+      "^NYA"
+    ],
+    "AVGO": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "ASML": [
+      "QQQ",
+      "^AEX",
+      "^IXIC"
+    ],
+    "MU": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "INTC": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "AMAT": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "TXN": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "MRVL": [
+      "QQQ",
+      "SPY",
+      "^IXIC"
+    ],
+    "ARM": [
+      "QQQ",
+      "^IXIC"
+    ],
+    "QCOM": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "LRCX": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "ADI": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "SMH": [],
+    "SNDK": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "PLTR": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "SNOW": [
+      "^NYA"
+    ],
+    "CRWD": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "PANW": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "SHOP": [
+      "QQQ",
+      "^IXIC"
+    ],
+    "ZM": [
+      "^IXIC"
+    ],
+    "DOCU": [
+      "^IXIC"
+    ],
+    "PATH": [
+      "^NYA"
+    ],
+    "SPOT": [
+      "^NYA"
+    ],
+    "NFLX": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "SNAP": [
+      "^NYA"
+    ],
+    "PINS": [
+      "^NYA"
+    ],
+    "SE": [
+      "^NYA"
+    ],
+    "NOW": [
+      "SPY",
+      "^NYA"
+    ],
+    "TEM": [
+      "^IXIC"
+    ],
+    "GLOB": [
+      "^NYA"
+    ],
+    "NBIS": [
+      "^IXIC",
+      "QQQ"
+    ],
+    "VZ": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "T": [
+      "SPY",
+      "^NYA"
+    ],
+    "AMX": [
+      "^MXX",
+      "^NYA"
+    ],
+    "TMUS": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "PG": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "KO": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "PEP": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "MO": [
+      "SPY",
+      "^NYA"
+    ],
+    "WMT": [
+      "SPY",
+      "DIA",
+      "QQQ",
+      "^IXIC"
+    ],
+    "TGT": [
+      "SPY",
+      "^NYA"
+    ],
+    "MDLZ": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "HSY": [
+      "SPY",
+      "^NYA"
+    ],
+    "UL": [
+      "^NYA",
+      "^FTSE",
+      "^AEX"
+    ],
+    "CL": [
+      "SPY",
+      "^NYA"
+    ],
+    "COST": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "KMB": [
+      "SPY",
+      "^NYA"
+    ],
+    "PM": [
+      "SPY",
+      "^NYA"
+    ],
+    "ABEV": [
+      "^BVSP",
+      "^NYA"
+    ],
+    "MCD": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "SBUX": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "NKE": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "ANF": [
+      "^NYA"
+    ],
+    "EBAY": [
+      "SPY",
+      "^IXIC"
+    ],
+    "URBN": [
+      "^IXIC"
+    ],
+    "ORLY": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "ETSY": [
+      "^NYA"
+    ],
+    "TM": [
+      "^N225",
+      "^NYA"
+    ],
+    "HMC": [
+      "^N225",
+      "^NYA"
+    ],
+    "NSANY": [
+      "^N225"
+    ],
+    "GM": [
+      "SPY",
+      "^NYA"
+    ],
+    "ARCO": [
+      "^NYA"
+    ],
+    "HD": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "RACE": [
+      "FTSEMIB.MI",
+      "^NYA"
+    ],
+    "TSLA": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "UBER": [
+      "SPY",
+      "^NYA"
+    ],
+    "RBLX": [
+      "^NYA"
+    ],
+    "TRIP": [
+      "^IXIC"
+    ],
+    "ABNB": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "NIO": [
+      "^HSI",
+      "^NYA"
+    ],
+    "MELI": [
+      "QQQ",
+      "^IXIC"
+    ],
+    "TCOM": [
+      "^HSI",
+      "^IXIC"
+    ],
+    "DIS": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "JMIA": [
+      "^NYA"
+    ],
+    "JNJ": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "LLY": [
+      "SPY",
+      "^NYA"
+    ],
+    "NVO": [
+      "^OMXC25",
+      "^NYA"
+    ],
+    "AMGN": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "^IXIC"
+    ],
+    "UNH": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "PFE": [
+      "SPY",
+      "^NYA"
+    ],
+    "ABT": [
+      "SPY",
+      "^NYA"
+    ],
+    "CVS": [
+      "SPY",
+      "^NYA"
+    ],
+    "ABBV": [
+      "SPY",
+      "^NYA"
+    ],
+    "TMO": [
+      "SPY",
+      "^NYA"
+    ],
+    "AZN": [
+      "^FTSE",
+      "^NYA"
+    ],
+    "CAH": [
+      "SPY",
+      "^NYA"
+    ],
+    "ISRG": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "MRNA": [
+      "SPY",
+      "^IXIC"
+    ],
+    "NVS": [
+      "^SSMI",
+      "^NYA"
+    ],
+    "PHG": [
+      "^AEX",
+      "^NYA"
+    ],
+    "MRK": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "GILD": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "BMY": [
+      "SPY",
+      "^NYA"
+    ],
+    "HIMS": [
+      "^NYA"
+    ],
+    "LMT": [
+      "SPY",
+      "^NYA"
+    ],
+    "RTX": [
+      "SPY",
+      "^NYA"
+    ],
+    "BA": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "HON": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "^IXIC"
+    ],
+    "ITA": [],
+    "RKLB": [
+      "^IXIC",
+      "QQQ"
+    ],
+    "ONDS": [
+      "^IXIC"
+    ],
+    "CAT": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "GE": [
+      "SPY",
+      "^NYA"
+    ],
+    "UAL": [
+      "SPY",
+      "^IXIC"
+    ],
+    "F": [
+      "SPY",
+      "^NYA"
+    ],
+    "AAL": [
+      "^IXIC"
+    ],
+    "UNP": [
+      "SPY",
+      "^NYA"
+    ],
+    "FDX": [
+      "SPY",
+      "^NYA"
+    ],
+    "PCAR": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "MMM": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "PAC": [
+      "^NYA"
+    ],
+    "GT": [
+      "^IXIC"
+    ],
+    "DOW": [
+      "SPY",
+      "^NYA"
+    ],
+    "PBI": [
+      "^NYA"
+    ],
+    "OXY": [
+      "SPY",
+      "^NYA"
+    ],
+    "XOM": [
+      "SPY",
+      "^NYA"
+    ],
+    "CVX": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "PSX": [
+      "SPY",
+      "^NYA"
+    ],
+    "YPF": [
+      "^MERV",
+      "^NYA"
+    ],
+    "VIST": [
+      "^MXX",
+      "^NYA"
+    ],
+    "VST": [
+      "SPY",
+      "^NYA"
+    ],
+    "PBR": [
+      "^NYA"
+    ],
+    "OKLO": [
+      "^NYA"
+    ],
+    "BP": [
+      "^FTSE",
+      "^NYA"
+    ],
+    "E": [
+      "FTSEMIB.MI",
+      "^NYA"
+    ],
+    "SHEL": [
+      "^FTSE",
+      "^NYA"
+    ],
+    "HAL": [
+      "SPY",
+      "^NYA"
+    ],
+    "SLB": [
+      "SPY",
+      "^NYA"
+    ],
+    "COP": [
+      "SPY",
+      "^NYA"
+    ],
+    "GPRK": [
+      "^NYA"
+    ],
+    "CEG": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "FSLR": [
+      "SPY",
+      "^IXIC"
+    ],
+    "NEE": [
+      "SPY",
+      "^NYA"
+    ],
+    "PAAS": [
+      "^NYA"
+    ],
+    "GLD": [],
+    "SLV": [],
+    "HMY": [
+      "^NYA"
+    ],
+    "COPX": [],
+    "URA": [],
+    "VALE": [
+      "^BVSP",
+      "^NYA"
+    ],
+    "LAC": [
+      "^NYA"
+    ],
+    "RIO": [
+      "^FTSE",
+      "^AXJO",
+      "^NYA"
+    ],
+    "GFI": [
+      "^NYA"
+    ],
+    "GGB": [
+      "^BVSP",
+      "^NYA"
+    ],
+    "FCX": [
+      "SPY",
+      "^NYA"
+    ],
+    "HL": [
+      "^NYA"
+    ],
+    "NEM": [
+      "SPY",
+      "^NYA"
+    ],
+    "NXE": [
+      "^GSPTSE",
+      "^NYA"
+    ],
+    "GOLD": [
+      "^GSPTSE",
+      "^NYA"
+    ],
+    "MUX": [
+      "^NYA"
+    ],
+    "CCJ": [
+      "^GSPTSE",
+      "^NYA"
+    ],
+    "BHP": [
+      "^FTSE",
+      "^AXJO",
+      "^NYA"
+    ],
+    "MP": [
+      "^NYA"
+    ],
+    "JPM": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "AXP": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "MA": [
+      "SPY",
+      "^NYA"
+    ],
+    "V": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "PYPL": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "AIG": [
+      "SPY",
+      "^NYA"
+    ],
+    "BRK-B": [
+      "SPY",
+      "^NYA"
+    ],
+    "AEG": [
+      "^AEX",
+      "^NYA"
+    ],
+    "WFC": [
+      "SPY",
+      "^NYA"
+    ],
+    "BK": [
+      "^NYA"
+    ],
+    "BCS": [
+      "^FTSE",
+      "^NYA"
+    ],
+    "HSBC": [
+      "^NYA",
+      "^FTSE",
+      "^HSI"
+    ],
+    "LYG": [
+      "^FTSE",
+      "^NYA"
+    ],
+    "ING": [
+      "^AEX",
+      "^NYA"
+    ],
+    "GS": [
+      "SPY",
+      "DIA",
+      "^NYA"
+    ],
+    "BX": [
+      "SPY",
+      "^NYA"
+    ],
+    "BAC": [
+      "SPY",
+      "^NYA"
+    ],
+    "MUFG": [
+      "^N225",
+      "^NYA"
+    ],
+    "SAN": [
+      "^IBEX",
+      "^NYA"
+    ],
+    "GGAL": [
+      "^MERV",
+      "^IXIC"
+    ],
+    "ITUB": [
+      "^BVSP",
+      "^NYA"
+    ],
+    "BBD": [
+      "^BVSP",
+      "^NYA"
+    ],
+    "BBAR": [
+      "^MERV",
+      "^NYA"
+    ],
+    "IBN": [
+      "^NYA"
+    ],
+    "NU": [
+      "^NYA"
+    ],
+    "XP": [
+      "^BVSP",
+      "^IXIC"
+    ],
+    "PAGS": [
+      "^BVSP",
+      "^NYA"
+    ],
+    "C": [
+      "SPY",
+      "^NYA"
+    ],
+    "SCHW": [
+      "SPY",
+      "^NYA"
+    ],
+    "USB": [
+      "SPY"
+    ],
+    "IBKR": [
+      "SPY"
+    ],
+    "DAL": [
+      "SPY"
+    ],
+    "BIIB": [
+      "SPY"
+    ],
+    "SYY": [
+      "SPY"
+    ],
+    "MDT": [
+      "SPY"
+    ],
+    "MS": [
+      "SPY"
+    ],
+    "O": [
+      "SPY"
+    ],
+    "AVY": [
+      "SPY"
+    ],
+    "SWKS": [
+      "SPY"
+    ],
+    "IP": [
+      "SPY"
+    ],
+    "LVS": [
+      "SPY"
+    ],
+    "KLAC": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "DECK": [
+      "SPY"
+    ],
+    "IFF": [
+      "SPY"
+    ],
+    "SNA": [
+      "SPY"
+    ],
+    "NUE": [
+      "SPY"
+    ],
+    "PLD": [
+      "SPY"
+    ],
+    "EFX": [
+      "SPY"
+    ],
+    "DE": [
+      "SPY"
+    ],
+    "DHR": [
+      "SPY"
+    ],
+    "LIN": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "SPGI": [
+      "SPY"
+    ],
+    "TJX": [
+      "SPY"
+    ],
+    "JCI": [
+      "SPY"
+    ],
+    "ADP": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "ECL": [
+      "SPY"
+    ],
+    "SHW": [
+      "SPY",
+      "DIA"
+    ],
+    "ROST": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "VRTX": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "DD": [
+      "SPY"
+    ],
+    "HOOD": [
+      "SPY"
+    ],
+    "GEV": [
+      "SPY"
+    ],
+    "DELL": [
+      "SPY"
+    ],
+    "GLW": [
+      "SPY"
+    ],
+    "WDC": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "FISV": [
+      "SPY"
+    ],
+    "A": [
+      "SPY"
+    ],
+    "ACGL": [
+      "SPY"
+    ],
+    "ADM": [
+      "SPY"
+    ],
+    "ADSK": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "AEE": [
+      "SPY"
+    ],
+    "AEP": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "AES": [],
+    "AFL": [
+      "SPY"
+    ],
+    "AIZ": [
+      "SPY"
+    ],
+    "AJG": [
+      "SPY"
+    ],
+    "AKAM": [
+      "SPY"
+    ],
+    "ALB": [
+      "SPY"
+    ],
+    "ALGN": [
+      "SPY"
+    ],
+    "ALL": [
+      "SPY"
+    ],
+    "ALLE": [
+      "SPY"
+    ],
+    "AMCR": [
+      "SPY"
+    ],
+    "AME": [
+      "SPY"
+    ],
+    "AMP": [
+      "SPY"
+    ],
+    "AMT": [
+      "SPY"
+    ],
+    "AON": [
+      "SPY"
+    ],
+    "AOS": [
+      "SPY"
+    ],
+    "APA": [
+      "SPY"
+    ],
+    "APD": [
+      "SPY"
+    ],
+    "APH": [
+      "SPY"
+    ],
+    "APO": [
+      "SPY"
+    ],
+    "APP": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "APTV": [
+      "SPY"
+    ],
+    "ARE": [],
+    "ARES": [
+      "SPY"
+    ],
+    "ATO": [
+      "SPY"
+    ],
+    "AVB": [],
+    "AWK": [
+      "SPY"
+    ],
+    "AXON": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "AZO": [
+      "SPY"
+    ],
+    "BAX": [
+      "SPY"
+    ],
+    "BBY": [
+      "SPY"
+    ],
+    "BDX": [
+      "SPY"
+    ],
+    "BEN": [
+      "SPY"
+    ],
+    "BKR": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "BLDR": [],
+    "BLK": [
+      "SPY"
+    ],
+    "BR": [
+      "SPY"
+    ],
+    "BRO": [
+      "SPY"
+    ],
+    "BSX": [
+      "SPY"
+    ],
+    "BXP": [
+      "SPY"
+    ],
+    "CAG": [],
+    "CARR": [
+      "SPY"
+    ],
+    "CB": [
+      "SPY"
+    ],
+    "CBOE": [
+      "SPY"
+    ],
+    "CCI": [
+      "SPY"
+    ],
+    "CCL": [
+      "SPY"
+    ],
+    "CDNS": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "CDW": [
+      "SPY"
+    ],
+    "CF": [
+      "SPY"
+    ],
+    "CFG": [
+      "SPY"
+    ],
+    "CHD": [
+      "SPY"
+    ],
+    "CHRW": [
+      "SPY"
+    ],
+    "CHTR": [
+      "SPY"
+    ],
+    "CI": [
+      "SPY"
+    ],
+    "CINF": [
+      "SPY"
+    ],
+    "CLX": [
+      "SPY"
+    ],
+    "CMCSA": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "CME": [
+      "SPY"
+    ],
+    "CMG": [
+      "SPY"
+    ],
+    "CMI": [
+      "SPY"
+    ],
+    "CMS": [
+      "SPY"
+    ],
+    "CNC": [
+      "SPY"
+    ],
+    "CNP": [
+      "SPY"
+    ],
+    "COF": [
+      "SPY"
+    ],
+    "COO": [
+      "SPY"
+    ],
+    "COR": [
+      "SPY"
+    ],
+    "CPB": [],
+    "CPRT": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "CPT": [
+      "SPY"
+    ],
+    "CRH": [
+      "SPY"
+    ],
+    "CRL": [
+      "SPY"
+    ],
+    "CSGP": [
+      "SPY"
+    ],
+    "CSX": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "CTAS": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "CTSH": [
+      "SPY"
+    ],
+    "CTVA": [],
+    "CVNA": [
+      "SPY"
+    ],
+    "D": [
+      "SPY"
+    ],
+    "DASH": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "DDOG": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "DG": [
+      "SPY"
+    ],
+    "DGX": [
+      "SPY"
+    ],
+    "DHI": [
+      "SPY"
+    ],
+    "DLR": [
+      "SPY"
+    ],
+    "DLTR": [
+      "SPY"
+    ],
+    "DOC": [
+      "SPY"
+    ],
+    "DOV": [
+      "SPY"
+    ],
+    "DPZ": [
+      "SPY"
+    ],
+    "DRI": [
+      "SPY"
+    ],
+    "DTE": [
+      "SPY"
+    ],
+    "DUK": [
+      "SPY"
+    ],
+    "DVA": [
+      "SPY"
+    ],
+    "DVN": [
+      "SPY"
+    ],
+    "DXCM": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "ED": [
+      "SPY"
+    ],
+    "EIX": [
+      "SPY"
+    ],
+    "EL": [
+      "SPY"
+    ],
+    "EME": [
+      "SPY"
+    ],
+    "EMR": [
+      "SPY"
+    ],
+    "EOG": [
+      "SPY"
+    ],
+    "EPAM": [],
+    "EQIX": [
+      "SPY"
+    ],
+    "EQR": [],
+    "EQT": [
+      "SPY"
+    ],
+    "ERIE": [
+      "SPY"
+    ],
+    "ES": [
+      "SPY"
+    ],
+    "ESS": [
+      "SPY"
+    ],
+    "ETN": [
+      "SPY"
+    ],
+    "ETR": [
+      "SPY"
+    ],
+    "EVRG": [
+      "SPY"
+    ],
+    "EW": [
+      "SPY"
+    ],
+    "EXC": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "EXPD": [
+      "SPY"
+    ],
+    "EXPE": [
+      "SPY"
+    ],
+    "EXR": [
+      "SPY"
+    ],
+    "FANG": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "FAST": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "FDS": [
+      "SPY"
+    ],
+    "FE": [
+      "SPY"
+    ],
+    "FFIV": [
+      "SPY"
+    ],
+    "FICO": [
+      "SPY"
+    ],
+    "FIS": [
+      "SPY"
+    ],
+    "FITB": [
+      "SPY"
+    ],
+    "FIX": [
+      "SPY"
+    ],
+    "FOX": [
+      "SPY"
+    ],
+    "FOXA": [
+      "SPY"
+    ],
+    "FRT": [
+      "SPY"
+    ],
+    "FTNT": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "FTV": [
+      "SPY"
+    ],
+    "GD": [
+      "SPY"
+    ],
+    "GDDY": [
+      "SPY"
+    ],
+    "GEHC": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "GIS": [
+      "SPY"
+    ],
+    "GNRC": [
+      "SPY"
+    ],
+    "GOOG": [
+      "SPY"
+    ],
+    "GPC": [
+      "SPY"
+    ],
+    "GPN": [
+      "SPY"
+    ],
+    "GWW": [
+      "SPY"
+    ],
+    "HAS": [
+      "SPY"
+    ],
+    "HBAN": [
+      "SPY"
+    ],
+    "HCA": [
+      "SPY"
+    ],
+    "HIG": [
+      "SPY"
+    ],
+    "HII": [
+      "SPY"
+    ],
+    "HLT": [
+      "SPY"
+    ],
+    "HOLX": [],
+    "HPE": [
+      "SPY"
+    ],
+    "HRL": [
+      "SPY"
+    ],
+    "HSIC": [
+      "SPY"
+    ],
+    "HUBB": [
+      "SPY"
+    ],
+    "HUM": [
+      "SPY"
+    ],
+    "ICE": [
+      "SPY"
+    ],
+    "IDXX": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "IEX": [
+      "SPY"
+    ],
+    "INCY": [
+      "SPY"
+    ],
+    "INTU": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "INVH": [
+      "SPY"
+    ],
+    "IQV": [
+      "SPY"
+    ],
+    "IR": [
+      "SPY"
+    ],
+    "IRM": [
+      "SPY"
+    ],
+    "IT": [
+      "SPY"
+    ],
+    "ITW": [
+      "SPY"
+    ],
+    "IVZ": [
+      "SPY"
+    ],
+    "JBHT": [
+      "SPY"
+    ],
+    "JBL": [
+      "SPY"
+    ],
+    "JKHY": [
+      "SPY"
+    ],
+    "KEY": [
+      "SPY"
+    ],
+    "KEYS": [
+      "SPY"
+    ],
+    "KHC": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "KIM": [
+      "SPY"
+    ],
+    "KMI": [
+      "SPY"
+    ],
+    "KR": [
+      "SPY"
+    ],
+    "KVUE": [],
+    "L": [
+      "SPY"
+    ],
+    "LDOS": [
+      "SPY"
+    ],
+    "LH": [
+      "SPY"
+    ],
+    "LII": [
+      "SPY"
+    ],
+    "LNT": [
+      "SPY"
+    ],
+    "LOW": [
+      "SPY"
+    ],
+    "LULU": [
+      "SPY"
+    ],
+    "LUV": [
+      "SPY"
+    ],
+    "LW": [],
+    "LYB": [
+      "SPY"
+    ],
+    "LYV": [
+      "SPY"
+    ],
+    "MAA": [
+      "SPY"
+    ],
+    "MAR": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "MAS": [
+      "SPY"
+    ],
+    "MCHP": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "MCK": [
+      "SPY"
+    ],
+    "MCO": [
+      "SPY"
+    ],
+    "MET": [
+      "SPY"
+    ],
+    "MGM": [
+      "SPY"
+    ],
+    "MKC": [
+      "SPY"
+    ],
+    "MLM": [
+      "SPY"
+    ],
+    "MNST": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "MOH": [],
+    "MPC": [
+      "SPY"
+    ],
+    "MPWR": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "MSCI": [
+      "SPY"
+    ],
+    "MTB": [
+      "SPY"
+    ],
+    "MTCH": [],
+    "MTD": [
+      "SPY"
+    ],
+    "NCLH": [
+      "SPY"
+    ],
+    "NDAQ": [
+      "SPY"
+    ],
+    "NDSN": [
+      "SPY"
+    ],
+    "NI": [
+      "SPY"
+    ],
+    "NOC": [
+      "SPY"
+    ],
+    "NRG": [
+      "SPY"
+    ],
+    "NSC": [
+      "SPY"
+    ],
+    "NTAP": [
+      "SPY"
+    ],
+    "NTRS": [
+      "SPY"
+    ],
+    "NVR": [
+      "SPY"
+    ],
+    "NWS": [
+      "SPY"
+    ],
+    "NWSA": [
+      "SPY"
+    ],
+    "NXPI": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "ODFL": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "OKE": [
+      "SPY"
+    ],
+    "OMC": [
+      "SPY"
+    ],
+    "ON": [
+      "SPY"
+    ],
+    "OTIS": [
+      "SPY"
+    ],
+    "PAYC": [],
+    "PAYX": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "PCG": [
+      "SPY"
+    ],
+    "PEG": [
+      "SPY"
+    ],
+    "PFG": [
+      "SPY"
+    ],
+    "PGR": [
+      "SPY"
+    ],
+    "PH": [
+      "SPY"
+    ],
+    "PHM": [
+      "SPY"
+    ],
+    "PKG": [
+      "SPY"
+    ],
+    "PNC": [
+      "SPY"
+    ],
+    "PNR": [
+      "SPY"
+    ],
+    "PNW": [
+      "SPY"
+    ],
+    "PODD": [
+      "SPY"
+    ],
+    "POOL": [],
+    "PPG": [
+      "SPY"
+    ],
+    "PPL": [
+      "SPY"
+    ],
+    "PRU": [
+      "SPY"
+    ],
+    "PSA": [
+      "SPY"
+    ],
+    "PTC": [
+      "SPY"
+    ],
+    "PWR": [
+      "SPY"
+    ],
+    "Q": [
+      "SPY"
+    ],
+    "RCL": [
+      "SPY"
+    ],
+    "REGN": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "RF": [
+      "SPY"
+    ],
+    "RJF": [
+      "SPY"
+    ],
+    "RL": [
+      "SPY"
+    ],
+    "RMD": [
+      "SPY"
+    ],
+    "ROK": [
+      "SPY"
+    ],
+    "ROL": [
+      "SPY"
+    ],
+    "ROP": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "RSG": [
+      "SPY"
+    ],
+    "SBAC": [
+      "SPY"
+    ],
+    "SJM": [
+      "SPY"
+    ],
+    "SMCI": [
+      "SPY"
+    ],
+    "SNPS": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "SO": [
+      "SPY"
+    ],
+    "SOLV": [
+      "SPY"
+    ],
+    "SPG": [
+      "SPY"
+    ],
+    "SRE": [
+      "SPY"
+    ],
+    "STE": [
+      "SPY"
+    ],
+    "STLD": [
+      "SPY"
+    ],
+    "STT": [
+      "SPY"
+    ],
+    "STX": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "STZ": [
+      "SPY"
+    ],
+    "SW": [
+      "SPY"
+    ],
+    "SWK": [
+      "SPY"
+    ],
+    "SYK": [
+      "SPY"
+    ],
+    "TAP": [],
+    "TDG": [
+      "SPY"
+    ],
+    "TDY": [
+      "SPY"
+    ],
+    "TECH": [],
+    "TEL": [
+      "SPY"
+    ],
+    "TER": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "TKO": [
+      "SPY"
+    ],
+    "TPL": [
+      "SPY"
+    ],
+    "TRGP": [
+      "SPY"
+    ],
+    "TRMB": [
+      "SPY"
+    ],
+    "TROW": [
+      "SPY"
+    ],
+    "TRV": [
+      "SPY",
+      "DIA"
+    ],
+    "TSCO": [
+      "SPY"
+    ],
+    "TSN": [
+      "SPY"
+    ],
+    "TTD": [],
+    "TTWO": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "TYL": [
+      "SPY"
+    ],
+    "UDR": [
+      "SPY"
+    ],
+    "UHS": [
+      "SPY"
+    ],
+    "ULTA": [
+      "SPY"
+    ],
+    "UPS": [
+      "SPY"
+    ],
+    "URI": [
+      "SPY"
+    ],
+    "VICI": [
+      "SPY"
+    ],
+    "VLO": [
+      "SPY"
+    ],
+    "VLTO": [
+      "SPY"
+    ],
+    "VMC": [
+      "SPY"
+    ],
+    "VRSK": [
+      "SPY"
+    ],
+    "VRSN": [
+      "SPY"
+    ],
+    "VTR": [
+      "SPY"
+    ],
+    "VTRS": [
+      "SPY"
+    ],
+    "WAB": [
+      "SPY"
+    ],
+    "WAT": [
+      "SPY"
+    ],
+    "WDAY": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "WEC": [
+      "SPY"
+    ],
+    "WM": [
+      "SPY"
+    ],
+    "WMB": [
+      "SPY"
+    ],
+    "WSM": [
+      "SPY"
+    ],
+    "WST": [
+      "SPY"
+    ],
+    "WTW": [
+      "SPY"
+    ],
+    "WY": [
+      "SPY"
+    ],
+    "WYNN": [
+      "SPY"
+    ],
+    "XEL": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "XYL": [
+      "SPY"
+    ],
+    "YUM": [
+      "SPY"
+    ],
+    "ZBH": [
+      "SPY"
+    ],
+    "ZBRA": [
+      "SPY"
+    ],
+    "ZTS": [
+      "SPY"
+    ],
+    "COIN": [
+      "SPY"
+    ],
+    "MOS": [],
+    "BKNG": [
+      "SPY",
+      "QQQ",
+      "^IXIC"
+    ],
+    "HWM": [
+      "SPY"
+    ],
+    "WELL": [
+      "SPY"
+    ],
+    "XYZ": [
+      "SPY"
+    ],
+    "MRSH": [
+      "SPY"
+    ],
+    "BG": [
+      "SPY"
+    ],
+    "BNY": [
+      "SPY"
+    ],
+    "BALL": [
+      "SPY"
+    ],
+    "BE": [
+      "SPY"
+    ],
+    "BF-B": [
+      "SPY"
+    ],
+    "CASY": [
+      "SPY"
+    ],
+    "CBRE": [
+      "SPY"
+    ],
+    "CIEN": [
+      "SPY"
+    ],
+    "COHR": [
+      "SPY"
+    ],
+    "CPAY": [
+      "SPY"
+    ],
+    "ECHO": [
+      "SPY"
+    ],
+    "EG": [
+      "SPY"
+    ],
+    "ELV": [
+      "SPY"
+    ],
+    "EXE": [
+      "SPY"
+    ],
+    "FDXF": [
+      "SPY"
+    ],
+    "FERG": [
+      "SPY"
+    ],
+    "FLEX": [
+      "SPY"
+    ],
+    "GEN": [
+      "SPY"
+    ],
+    "GL": [
+      "SPY"
+    ],
+    "HONA": [
+      "SPY"
+    ],
+    "HST": [
+      "SPY"
+    ],
+    "ILMN": [
+      "SPY"
+    ],
+    "J": [
+      "SPY"
+    ],
+    "KDP": [
+      "SPY"
+    ],
+    "KKR": [
+      "SPY"
+    ],
+    "LEN": [
+      "SPY"
+    ],
+    "LHX": [
+      "SPY"
+    ],
+    "LITE": [
+      "SPY"
+    ],
+    "P": [
+      "SPY"
+    ],
+    "RDDT": [
+      "SPY"
+    ],
+    "REG": [
+      "SPY"
+    ],
+    "RVTY": [
+      "SPY"
+    ],
+    "SKYD": [
+      "SPY"
+    ],
+    "SYF": [
+      "SPY"
+    ],
+    "TFC": [
+      "SPY"
+    ],
+    "TPR": [
+      "SPY"
+    ],
+    "TT": [
+      "SPY"
+    ],
+    "TWLO": [
+      "SPY"
+    ],
+    "TXT": [
+      "SPY"
+    ],
+    "VEEV": [
+      "SPY"
+    ],
+    "VMRK": [
+      "SPY"
+    ],
+    "VRT": [
+      "SPY"
+    ],
+    "VYLR": [
+      "SPY"
+    ],
+    "WRB": [
+      "SPY"
+    ],
+    "MSTR": [
+      "QQQ",
+      "^IXIC"
+    ],
+    "OKTA": [
+      "SPY"
+    ],
+    "SN": [
+      "SPY"
+    ],
+    "RKT": [
+      "SPY"
+    ],
+    "LNG": [
+      "SPY"
+    ],
+    "ROIV": [
+      "SPY"
+    ]
+  },
+  "nota_08092026": "Se agregaron 36 CEDEARs de BYMA que faltaban. La membresia del S&P se verifico contra la matriz SP del panel de pruebas al 2026-08-07, que es la misma fuente que usa el backtest. Solo se marco SPY: la pertenencia a Dow y Nasdaq-100 no se verifico y el motor no la usa (filtro_indice = SPY).",
+  "nota_09092026": "Se agregaron 318 miembros del S&P que faltaban, para que el motor rankee sobre el indice completo (467) y no sobre los 147 que estaban en el snapshot. No son CEDEARs: entran al ranking, no a la operatoria.",
+  "nota_09092026b": "Se marcaron COIN y MOS como miembros del S&P. Estaban en el archivo de precios, tienen balance de la SEC y tienen CEDEAR, y la matriz SP del panel de pruebas los marca como miembros al 2026-08-07, pero la marca no se habia copiado aca, asi que el motor no los rankeaba. Verificado el 09/09/2026 comparando los 467 marcados SPY contra la ultima fila de la matriz SP del panel: las unicas cuatro diferencias eran BG, BNY, COIN y MOS; BG y BNY quedan afuera porque no tienen CEDEAR.",
+  "nota_11092026": "Se marco BKNG (Booking) como miembro del S&P. Faltaba por la misma falla del nombre viejo: el panel de pruebas lo tiene como PCLN con la marca apagada, y membresia_indices.json se construyo desde esa matriz. Booking es miembro del S&P 500, tiene CEDEAR en BYMA (ratio 700) y desde el 10/09/2026 tiene balances en piotroski_sec.csv (8 ejercicios, el ultimo del 18/02/2026).",
+  "nota_11092026b": "Se marcaron HWM, WELL, XYZ, MRSH y MRVL como miembros del S&P. Salieron de cruzar la lista OFICIAL de constituyentes del S&P 500 (503 papeles) contra el PDF de CEDEARs de BYMA: de los 156 miembros del indice con CEDEAR, estos cinco no estaban completos en el sistema. MRVL ya estaba en el archivo de precios y solo le faltaba la marca. WELL (fondo inmobiliario de salud) y MRSH (corretaje de seguros) son de los rubros defensivos, que tienen menos del 10% de cobertura de CEDEARs y son los que amortiguan el año malo. MRSH es el nombre nuevo de Marsh & McLennan, que BYMA todavia lista como MMC.",
+  "nota_spy": "28/10/2026. SPY: igualada a la lista oficial de 503 (Historial/sp500_constituents_2026-10-28.csv). DIA: igualada a los 30 del Dow (se agregan TRV y SHW). QQQ: se agregan 47 papeles de la foto que estan en el Nasdaq-100 segun la composicion de junio de 2026 (chartrow.com) y se saca EA; no se pudo confirmar a quien reemplazo SpaceX el 07/07/2026. WMT pasa de ^NYA a ^IXIC (se mudo al Nasdaq). Los indices extranjeros (^FTSE, ^HSI, etc.) no se revisaron. Todo papel con QQQ lleva tambien ^IXIC (Nasdaq Composite).",
+  "nota_12122026": "12/12/2026. SPY: salen KVUE (04/11, reemplazada por OKTA), AES (02/12, por SN) y TECH (04/12, por RKT), segun los comunicados de S&P Dow Jones Indices del 30/10, 23/11 y 01/12/2026. 20/12/2026: aplicado el cambio del 21/12/2026 (comunicado de S&P Dow Jones Indices del 04/12/2026): entran LNG (Cheniere Energy) y ROIV (Roivant Sciences); salen ARE (Alexandria Real Estate) y MOS (Mosaic), que pasan al S&P SmallCap 600. ARE y MOS siguen en el snapshot."
 }
